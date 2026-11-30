@@ -1,0 +1,31 @@
+[project]
+name = "new-video-motion"
+version = "0.1.0"
+description = "Local semi-automated 9:16 Vox-style video production pipeline"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=1.0.0",
+    "pydantic>=2.7.0",
+    "python-dotenv>=1.0.1",
+    "pillow>=10.3.0",
+    "faster-whisper>=1.0.3",
+    "cryptography>=42.0.0,<45.0.0",
+]
+
+[project.optional-dependencies]
+cutout = [
+    "rembg>=2.0.50",
+    "onnxruntime>=1.16.0,<1.20.0",
+    "numba>=0.59.0,<0.61.0",
+    "llvmlite>=0.42.0,<0.44.0",
+    "opencv-python-headless>=4.8.0,<4.11.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

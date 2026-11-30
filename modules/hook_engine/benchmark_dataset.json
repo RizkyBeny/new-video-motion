@@ -1,0 +1,27 @@
+[
+  {"text": "Atlantis wasn't destroyed by water—it was erased from 3,000 years of maps.", "expected_pass": true},
+  {"text": "Why did 14 million people suddenly stop using cash in 2024?", "expected_pass": true},
+  {"text": "Everyone thinks Rome fell in 476, but that's actually a lie.", "expected_pass": true},
+  {"text": "This $2 map hid the world's biggest secret for 400 years.", "expected_pass": true},
+  {"text": "Why NASA banned this specific 1972 photograph from public archives.", "expected_pass": true},
+  {"text": "One missing bolt caused a $1.2 billion disaster in 11 seconds.", "expected_pass": true},
+  {"text": "Kenapa 90% peta dunia yang kamu lihat itu sebenarnya salah?", "expected_pass": true},
+  {"text": "Kota ini hilang 2.000 tahun, tapi baru ditemukan lewat 1 foto satelit.", "expected_pass": true},
+  {"text": "Bukan karena perang, kerajaan ini hancur hanya gara-gara 1 rempah.", "expected_pass": true},
+  {"text": "Rahasia di balik kenapa jam tangan iklan selalu menunjuk 10:10.", "expected_pass": true},
+  {"text": "Tiga negara pernah bangkrut dalam 48 jam gara-gara 1 bunga tulip.", "expected_pass": true},
+  {"text": "Kenapa pesawat komersial tidak pernah terbang lurus melintasi Pasifik?", "expected_pass": true},
+
+  {"text": "Halo guys, di video kali ini kita akan membahas tentang sejarah Atlantis.", "expected_pass": false},
+  {"text": "Welcome back to my channel, today we are going to talk about maps.", "expected_pass": false},
+  {"text": "In this video I want to explain why Roman architecture was so interesting to historians.", "expected_pass": false},
+  {"text": "Pernah ga sih kalian kepikiran tentang bagaimana uang kertas dibuat di pabrik?", "expected_pass": false},
+  {"text": "Mari kita bahas bersama-sama mengenai topik yang sangat menarik hari ini yaitu ekonomi.", "expected_pass": false},
+  {"text": "Have you ever wondered how airplanes fly across the ocean safely every single day?", "expected_pass": false},
+  {"text": "Let's talk about something cool that happened a very long time ago in ancient Greece.", "expected_pass": false},
+  {"text": "Hi guys, jadi hari ini aku mau cerita sedikit soal fakta unik luar angkasa.", "expected_pass": false},
+  {"text": "Pada kesempatan kali ini saya akan menjelaskan tentang fenomena alam yang langka.", "expected_pass": false},
+  {"text": "Sejarah itu sangat penting untuk kita pelajari agar kita bisa memahami masa depan yang cerah dan baik.", "expected_pass": false},
+  {"text": "Maps are very useful tools that people use when they travel to new places.", "expected_pass": false},
+  {"text": "Ada banyak sekali fakta menarik di dunia ini yang mungkin belum kamu ketahui sebelumnya.", "expected_pass": false}
+]

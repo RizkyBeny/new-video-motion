@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sejarah Kopi Kapal Api — Full-Density Vox v2</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+</head>
+<body>
+  <main id="stage" data-fps="30" data-duration="59.5">
+    <img class="bg-archival" src="../../assets/projects/kopi-kapal-api/bg_archival.jpg" alt="Archival Background" />
+
+    <!-- SCENE 1: Full-Density Hook (Top headline + Full-bleed Harbor + Waves + Bottom Steamship + EST 1927) -->
+    <section class="scene" id="s1_hook">
+      <div class="torn-headline-strip"><div class="masking-tape top-tape"></div><span>KAPAL UAP 1927?</span></div>
+      <img class="full-band-plate" style="top: 290px;" src="../../assets/projects/kopi-kapal-api/torn/harbor_plate_torn.png" alt="Pelabuhan 1927" />
+      <img class="waves-band" style="top: 250px;" src="../../assets/projects/atlantis-recreation/cutouts/waves_strip.png" alt="Waves" />
+      <img class="bottom-left-hero" src="../../assets/projects/kopi-kapal-api/cutouts/steamship_cutout.png" alt="Kapal Uap" />
+      <div class="torn-label bottom-right-tag">EST. 1927</div>
+    </section>
+
+    <!-- SCENE 2: Heroic 3 Brothers + Full Roastery + Manuscript + Label (90% Fill) -->
+    <section class="scene" id="s2_1927">
+      <div class="torn-headline-strip"><div class="masking-tape top-tape"></div><span>PABEAN • 1927</span></div>
+      <img class="top-right-manuscript" src="../../assets/projects/atlantis-recreation/cutouts/manuscript.png" alt="Arsip 1927" />
+      <img class="hero-portrait-tall" style="left: 30px; top: 230px;" src="../../assets/projects/kopi-kapal-api/cutouts/brothers_cutout.png" alt="3 Bersaudara" />
+      <img class="bottom-full-plate" src="../../assets/projects/kopi-kapal-api/torn/roastery_plate_torn.png" alt="Roastery Hap Hoo Tjan" />
+      <div class="torn-label bottom-right-tag">HAP HOO TJAN</div>
+    </section>
+
+    <!-- SCENE 3: Full-Bleed Onthel + Bottom Harbor Detail + Pelaut Tag -->
+    <section class="scene" id="s3_onthel">
+      <div class="torn-headline-strip"><div class="masking-tape top-tape"></div><span>TANJUNG PERAK</span></div>
+      <img class="full-band-plate" style="top: 280px;" src="../../assets/projects/kopi-kapal-api/torn/onthel_plate_torn.png" alt="Sepeda Onthel" />
+      <img class="bottom-left-plate" src="../../assets/projects/kopi-kapal-api/torn/harbor_plate_torn.png" alt="Pelabuhan" />
+      <div class="torn-label bottom-right-tag">PARA PELAUT</div>
+    </section>
+
+    <!-- SCENE 4: Heroic Soedomo + Bottom Steamship + Global Map Corner -->
+    <section class="scene" id="s4_kapal_api">
+      <div class="torn-headline-strip"><div class="masking-tape top-tape"></div><span>SIMBOL HARAPAN</span></div>
+      <img class="hero-portrait-tall" style="left: 190px; top: 220px;" src="../../assets/projects/kopi-kapal-api/cutouts/soedomo_cutout.png" alt="Soedomo" />
+      <img class="bottom-left-hero" src="../../assets/projects/kopi-kapal-api/cutouts/steamship_cutout.png" alt="Kapal Api" />
+      <img class="bottom-right-plate" src="../../assets/projects/kopi-kapal-api/torn/global_map_plate_torn.png" alt="Peta" />
+      <div class="torn-label bottom-center-low">SOEDOMO • KAPAL API</div>
+    </section>
+
+    <!-- SCENE 5: 3-Band Vertical Stack (Factory Top + Ledger Mid + Roastery Bottom — 94% Fill) -->
+    <section class="scene" id="s5_irony">
+      <div class="torn-headline-strip"><div class="masking-tape top-tape"></div><span>TITIK BALIK 1980</span></div>
+      <img class="band-top-plate" src="../../assets/projects/kopi-kapal-api/torn/bankrupt_factory_torn.png" alt="Pabrik Tutup" />
+      <div class="archival-ledger band-mid-ledger">
+        <div class="ledger-head">ERA 1980-AN</div>
+        <p>Hap Hoo Tjan: <span>Tutup</span> &nbsp;|&nbsp; Kapal Api: <strong class="lime-hl">Inovasi Kemasan</strong></p>
+        <div class="red-stamp">MELESAT</div>
+      </div>
+      <img class="band-bottom-plate" src="../../assets/projects/kopi-kapal-api/torn/roastery_plate_torn.png" alt="Produksi Baru" />
+    </section>
+
+    <!-- SCENE 6: Full-Bleed Maritime Map + Manuscript + Steamship + Export Tags -->
+    <section class="scene" id="s6_global">
+      <div class="torn-headline-strip"><div class="masking-tape top-tape"></div><span>EKSPANSI 1985</span></div>
+      <img class="full-band-plate" style="top: 280px;" src="../../assets/projects/kopi-kapal-api/torn/global_map_plate_torn.png" alt="Peta Ekspansi" />
+      <img class="top-right-manuscript" src="../../assets/projects/atlantis-recreation/cutouts/manuscript.png" alt="Dokumen" />
+      <img class="bottom-left-hero" src="../../assets/projects/kopi-kapal-api/cutouts/steamship_cutout.png" alt="Ekspor" />
+      <div class="torn-label bottom-right-tag">1985–1987 GLOBAL</div>
+    </section>
+
+    <!-- SCENE 7: Full-Bleed Roastery + Hero Cup + CTA -->
+    <section class="scene" id="s7_legacy">
+      <div class="torn-headline-strip"><div class="masking-tape top-tape"></div><span>HAMPIR SEABAD</span></div>
+      <img class="full-band-plate" style="top: 270px;" src="../../assets/projects/kopi-kapal-api/torn/roastery_plate_torn.png" alt="Seabad" />
+      <img class="bottom-center-cup" src="../../assets/projects/kopi-kapal-api/cutouts/cup_cutout.png" alt="Kopi Kapal Api" />
+      <div class="torn-label bottom-center-low">KOPI FAVORITMU?</div>
+    </section>
+
+    <div id="caption-band"></div>
+  </main>
+  <script src="timeline.js"></script>
+</body>
+</html>

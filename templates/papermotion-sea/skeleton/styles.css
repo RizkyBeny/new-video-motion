@@ -1,0 +1,14 @@
+:root {
+  --bg: #1B4A63;
+  --ink: #FDF1DC;
+  --accent: #F28A3A;
+  --highlight: #FFD9A6;
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+html, body {
+  margin: 0; padding: 0; width: 1080px; height: 1920px;
+  overflow: hidden; background: var(--bg); color: var(--ink);
+  font-family: var(--font-body);
+}

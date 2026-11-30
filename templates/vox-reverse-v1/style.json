@@ -1,0 +1,31 @@
+{
+  "code_name": "vox-reverse-v1",
+  "description": "6-dimension reverse-engineered Vox Archival Map style from vwA3YZ5-H4M.",
+  "palette": {
+    "ocean": "#C8B99B",
+    "land": "#DFD3BA",
+    "ink": "#181818",
+    "highlight": "#F7D716",
+    "gold_zone": "#DAB22A",
+    "accent": "#D93829",
+    "paper_white": "#F9F6EE"
+  },
+  "typography": {
+    "display": "Anton",
+    "body": "Inter",
+    "mono": "Oswald"
+  },
+  "motion": {
+    "primary_ease": "expo.out",
+    "wipe_duration": "0.35s",
+    "route_draw_duration": "0.85s",
+    "camera_drift": "continuous slow map pan & zoom (1.00 -> 1.04)"
+  },
+  "pacing_wpm": 155,
+  "visual_rules": [
+    "Zero bulky square frames around cutouts — float directly on parchment map",
+    "Yellow #F7D716 highlight bar wipes left-to-right in 0.35s",
+    "Concentric target pins pop with back.out(1.6) before dashed route draws",
+    "Translucent gold polygon zones (#DAB22A at 42% alpha) highlight multi-point regions"
+  ]
+}

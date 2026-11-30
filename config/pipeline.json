@@ -1,0 +1,20 @@
+{
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "format": "mp4",
+    "codec": "libx264"
+  },
+  "voice": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash-preview-tts",
+    "voice_name": "Charon",
+    "strict": true
+  },
+  "hook_engine": {
+    "max_margin_error": 0.10,
+    "min_score_threshold": 75,
+    "max_spoken_seconds": 3.0
+  }
+}

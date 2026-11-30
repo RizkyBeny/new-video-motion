@@ -1,0 +1,31 @@
+{
+  "code_name": "cinematic-doc-v1",
+  "description": "Zero-grain 2.5D cinematic documentary template reverse-engineered from 30qXDNYWzzs with 4 reusable archetypes: depth-behind, spotlight-frame, corkboard-zoom, and cinematic-push.",
+  "palette": {
+    "dark_room": "#120f0c",
+    "warm_sky": "#d9cbb4",
+    "corkboard": "#8f5f34",
+    "crimson": "#c93b3b",
+    "gold_frame": "#c89d4c",
+    "ivory": "#f5efe6",
+    "paper_doc": "#eae0cc"
+  },
+  "typography": {
+    "display": "Playfair Display",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "motion": {
+    "primary_ease": "power3.out",
+    "corkboard_zoom": "scale(1.0) -> scale(1.22) smooth push-in",
+    "marker_circle": "stroke-dashoffset draw in 0.75s",
+    "grain": "none (strictly zero grain)"
+  },
+  "pacing_wpm": 155,
+  "visual_rules": [
+    "Strictly zero grain or film-noise overlays",
+    "2.5D layering: giant crimson text behind hero cutout in depth-behind scenes",
+    "Dark room overhead spotlight illuminating ornate gold frame in spotlight-frame scenes",
+    "Corkboard pinned documents with camera zoom-in, red marker circle, and red stamp"
+  ]
+}

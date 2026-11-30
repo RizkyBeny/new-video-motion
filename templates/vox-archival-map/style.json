@@ -1,0 +1,30 @@
+{
+  "code_name": "vox-archival-map",
+  "description": "Warm aged-parchment Vox documentary map theme reverse-engineered from vwA3YZ5-H4M: condensed uppercase Anton typography, #F7D716 yellow highlight bars, concentric target pins, dashed black route lines, and floating white-bordered paper cutouts directly on vintage map paper.",
+  "palette": {
+    "background": "#C8B99B",
+    "land": "#DFD3BA",
+    "ink": "#181818",
+    "highlight": "#F7D716",
+    "gold_zone": "#DAB22A",
+    "accent": "#D93829",
+    "paper_edge": "#F9F6EE"
+  },
+  "typography": {
+    "display": "Anton",
+    "body": "Inter",
+    "mono": "Oswald"
+  },
+  "motion": {
+    "primary_ease": "power3.out",
+    "camera_drift": "slow documentary map pan & zoom",
+    "cutout_border": "floating white cutout edge + soft drop shadow directly on map"
+  },
+  "pacing_wpm": 155,
+  "visual_rules": [
+    "Aged parchment vintage map background with fold creases and grain",
+    "Bold condensed uppercase Anton headlines with #F7D716 yellow block highlights",
+    "Floating rembg paper cutouts directly on map (no bulky square frames)",
+    "Concentric target pins + thick black dashed route lines + translucent gold zones"
+  ]
+}

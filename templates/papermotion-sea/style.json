@@ -1,0 +1,30 @@
+{
+  "code_name": "papermotion-sea",
+  "description": "Tide (sea) multi-layered torn-paper cutout style with diagonal light shafts, rim-lit paper props, and organic spring/current drift.",
+  "palette": {
+    "background": "#1B4A63",
+    "sea_mid": "#225A73",
+    "sea_far": "#2A6A82",
+    "sand": "#B3A07A",
+    "ink": "#FDF1DC",
+    "accent": "#F28A3A",
+    "coral": "#DD7660",
+    "highlight": "#FFD9A6"
+  },
+  "typography": {
+    "display": "Playfair Display",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "motion": {
+    "primary_ease": "power3.out",
+    "camera_drift": "continuous sea current sway + subtle handheld drift",
+    "cutout_border": "4px solid #FDF1DC"
+  },
+  "pacing_wpm": 155,
+  "visual_rules": [
+    "Multi-layered torn-paper horizontal ridges with soft drop shadows",
+    "Diagonal translucent light shafts (angle 0.22) across the water/sky",
+    "Crisp rim-lit paper cutouts with paper-grain texture overlay"
+  ]
+}

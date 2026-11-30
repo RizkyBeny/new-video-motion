@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Prompt Test Keyframe — Vox Editorial Paper-Cutout</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@800;900&family=Playfair+Display:ital,wght@0,800;1,800&display=swap');
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0; width: 1080px; height: 1920px;
+      overflow: hidden; background: #dfd2b8; font-family: 'Inter', sans-serif;
+    }
+    #stage {
+      position: relative; width: 1080px; height: 1920px;
+      background: #dfd2b8;
+      background-image:
+        linear-gradient(rgba(90, 72, 48, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(90, 72, 48, 0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    .paper-crease {
+      position: absolute; left: 0; right: 0; top: 760px; height: 5px;
+      background: linear-gradient(180deg, rgba(70, 54, 34, 0.22), rgba(255, 250, 240, 0.25));
+      z-index: 2;
+    }
+    /* Consistent top-left light -> bottom-right crisp paper drop shadow */
+    .cutout {
+      position: absolute;
+      filter: drop-shadow(12px 16px 14px rgba(28, 20, 12, 0.34));
+    }
+    .ransom-row {
+      position: absolute; top: 110px; left: 60px; right: 60px;
+      display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; z-index: 20;
+    }
+    .tile {
+      padding: 12px 28px;
+      box-shadow: 10px 12px 0px rgba(24, 18, 10, 0.28);
+      clip-path: polygon(2% 4%, 98% 0%, 100% 96%, 90% 100%, 4% 97%);
+      text-transform: uppercase;
+    }
+    .t-dark { background: #18181b; color: #f2ece0; font-family: 'Anton', sans-serif; font-size: 76px; transform: rotate(-2.5deg); }
+    .t-cream { background: #f2ece0; color: #18181b; font-family: 'Playfair Display', serif; font-weight: 800; font-size: 70px; transform: rotate(2deg); }
+    .t-lime { background: #7cff2e; color: #18181b; font-family: 'Inter', sans-serif; font-weight: 900; font-size: 72px; transform: rotate(-1.5deg); }
+    .t-red { background: #b91c1c; color: #f2ece0; font-family: 'Anton', sans-serif; font-size: 74px; transform: rotate(1.8deg); }
+
+    .tape {
+      position: absolute; width: 130px; height: 42px;
+      background: rgba(226, 214, 174, 0.82);
+      box-shadow: 2px 4px 6px rgba(0,0,0,0.16); z-index: 25;
+    }
+    svg.arrows { position: absolute; inset: 0; width: 1080px; height: 1920px; z-index: 18; pointer-events: none; }
+
+    .note-box {
+      position: absolute; background: #f2ece0; padding: 20px 28px;
+      box-shadow: 10px 14px 12px rgba(24, 18, 10, 0.30);
+      clip-path: polygon(1% 2%, 99% 0%, 100% 97%, 93% 100%, 2% 98%);
+      z-index: 15;
+    }
+    .note-kicker { font-size: 22px; font-weight: 900; color: #991b1b; letter-spacing: 2px; }
+    .note-body { font-family: 'Anton', sans-serif; font-size: 42px; color: #18181b; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <main id="stage">
+    <div class="paper-crease"></div>
+
+    <!-- Ransom-note tiles -->
+    <div class="ransom-row">
+      <div class="tile t-cream">KENAPA</div>
+      <div class="tile t-dark">SATU</div>
+      <div class="tile t-lime">KAPAL</div>
+      <div class="tile t-red">1927?</div>
+    </div>
+
+    <!-- Cutout 1: Top-left Harbor Plate -->
+    <div class="cutout" style="top: 340px; left: 45px; width: 640px; z-index: 10; transform: rotate(-1.5deg);">
+      <div class="tape" style="top: -18px; left: 40px; transform: rotate(-12deg);"></div>
+      <img src="../../assets/projects/kopi-kapal-api/torn/harbor_plate_torn.png" style="width: 100%; display: block;" />
+    </div>
+
+    <!-- Cutout 2: Mid-right Soedomo Portrait -->
+    <div class="cutout" style="top: 660px; right: 40px; width: 420px; z-index: 12; transform: rotate(2deg);">
+      <img src="../../assets/projects/kopi-kapal-api/cutouts/soedomo_cutout.png" style="width: 100%; display: block;" />
+    </div>
+
+    <!-- Editorial Note Card -->
+    <div class="note-box" style="top: 900px; left: 55px; width: 520px; transform: rotate(-1deg);">
+      <div class="note-kicker">TANJUNG PERAK • 1927</div>
+      <div class="note-body">SIMBOL HARAPAN BARU</div>
+    </div>
+
+    <!-- Cutout 3: Bottom-left Onthel -->
+    <div class="cutout" style="top: 1150px; left: 50px; width: 470px; z-index: 11;">
+      <img src="../../assets/projects/kopi-kapal-api/cutouts/onthel_cutout.png" style="width: 100%; display: block;" />
+    </div>
+
+    <!-- Cutout 4: Bottom-right Steamship -->
+    <div class="cutout" style="top: 1240px; right: 45px; width: 500px; z-index: 13; transform: rotate(-2deg);">
+      <div class="tape" style="top: -16px; right: 45px; transform: rotate(10deg);"></div>
+      <img src="../../assets/projects/kopi-kapal-api/cutouts/steamship_cutout.png" style="width: 100%; display: block;" />
+    </div>
+
+    <!-- Dashed Ink Arrows connecting cutouts -->
+    <svg class="arrows" viewBox="0 0 1080 1920">
+      <defs>
+        <marker id="ink-arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+          <path d="M1,1 L10,6 L1,11 Z" fill="#18181b" />
+        </marker>
+        <marker id="red-arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+          <path d="M1,1 L10,6 L1,11 Z" fill="#b91c1c" />
+        </marker>
+      </defs>
+      <!-- Harbor -> Soedomo -->
+      <path d="M 680 540 Q 830 520 820 650" fill="none" stroke="#18181b" stroke-width="6" stroke-dasharray="16 12" stroke-linecap="round" marker-end="url(#ink-arrow)" />
+      <!-- Note -> Onthel -->
+      <path d="M 280 1040 Q 250 1090 265 1140" fill="none" stroke="#b91c1c" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round" marker-end="url(#red-arrow)" />
+      <!-- Onthel -> Steamship -->
+      <path d="M 510 1440 Q 565 1480 610 1430" fill="none" stroke="#18181b" stroke-width="6" stroke-dasharray="16 12" stroke-linecap="round" marker-end="url(#ink-arrow)" />
+    </svg>
+  </main>
+</body>
+</html>

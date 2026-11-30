@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cuan Chaos v1 — Flow MCP Clipping</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+</head>
+<body>
+  <main id="stage" data-fps="30" data-duration="3.0">
+    <section class="scene" id="act_1">
+      <div class="fig-badge"><span class="fig-label">FIG.</span><span class="fig-num">01</span></div>
+      <div class="index-pill"><div class="index-kicker">FIG. 01 • FAKTA SEJARAH</div><div class="index-title">1972: Sang Pencetus Ide</div></div>
+      <div class="camera-rig" data-panx="10" data-pany="-6" data-zoom="1.04">
+        <div class="clipping" data-delay="0.15" data-fx="-80" data-fy="40" style="left:150px; top:380px; width:760px; transform:rotate(-1.5deg);"><img src="stickers/flow_founder.png" alt="clipping" /></div>
+        <div class="ransom-tile tile-terracotta" data-delay="0.45" style="left:700px; top:1060px; transform:rotate(-3.0deg);">1972</div>
+        <div class="ransom-tile tile-charcoal" data-delay="0.6" style="left:90px; top:1140px; transform:rotate(2.0deg);">SANMARU</div>
+        <div class="margin-note" style="left:120px; top:310px; transform:rotate(-2.5deg);">Generated via Flow MCP (0 credits)!</div>
+        <svg class="arrow-layer" viewBox="0 0 1080 1920">
+          <defs>
+            <marker id="head-ink-act_1" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11 Z" fill="#1a1a1a" /></marker>
+            <marker id="head-terracotta-act_1" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11 Z" fill="#c85a28" /></marker>
+          </defs>
+          <path class="dashed-arrow" data-delay="0.5" d="M 520 1000 Q 640 1020 690 1080" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-dasharray="14 10" stroke-linecap="round" marker-end="url(#head-ink-act_1)" />
+        </svg>
+      </div>
+    </section>
+    <div id="subtitle-pill"></div>
+  </main>
+  <script src="timeline.js"></script>
+</body>
+</html>

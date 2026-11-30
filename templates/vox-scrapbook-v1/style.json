@@ -1,0 +1,28 @@
+{
+  "code_name": "vox-scrapbook-v1",
+  "description": "9:16 vertical archival rag-paper collage documentary style modeled 1:1 on Wvxf1GfCLS0 (VOX STYLE : Atlantis). Zero grain, 85-95% non-overlapping canvas fill, torn white paper borders (#F2ECE0), and word-by-word #7CFF2E kinetic captions.",
+  "pacing_wpm": 145,
+  "palette": {
+    "background": "#DFD2B8",
+    "paper_edge": "#F2ECE0",
+    "ink": "#18181B",
+    "accent": "#7CFF2E",
+    "highlight": "#7CFF2E"
+  },
+  "typography": {
+    "display": "Anton",
+    "body": "Inter"
+  },
+  "motion": {
+    "primary_ease": "power3.out",
+    "camera_drift": "subtle scale/translate parallax on plates, zero noisy film grain",
+    "cutout_border": "14px jagged torn-paper white border (#F2ECE0) + soft drop-shadow"
+  },
+  "visual_rules": [
+    "ZERO noisy digital grain anywhere on background or plates",
+    "85-95% canvas fill density using Quadrant Grid, 3-Band Vertical Stack, or Full-Bleed Climax",
+    "1 unique woodcut engraving asset per spoken keyword — zero asset reuse",
+    "Corner maps and manuscripts use mix-blend-mode: multiply for seamless archival integration",
+    "Real-time word-by-word #7CFF2E kinetic captions synced to Whisper timestamps.json"
+  ]
+}

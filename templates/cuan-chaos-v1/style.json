@@ -1,0 +1,32 @@
+{
+  "code_name": "cuan-chaos-v1",
+  "description": "9:16 vertical editorial pen-and-ink die-cut clipping documentary style modeled 1:1 on sejarah_indomie_cuan_chaos_9x16.mp4. Warm cream paper (#F4ECE0), charcoal ink (#1A1A1A), burnt terracotta accent (#C85A28), die-cut white sticker clippings (#F8F4EB), progressive dashed ink arrows, beat-by-beat ransom tiles, 2D virtual camera pan/zoom, and #1E1E1E subtitle pill with #E6B83A active word.",
+  "pacing_wpm": 145,
+  "palette": {
+    "background": "#F4ECE0",
+    "sticker_border": "#F8F4EB",
+    "ink": "#1A1A1A",
+    "accent": "#C85A28",
+    "subtitle_pill": "#1E1E1E",
+    "subtitle_text": "#FFFFFF",
+    "highlight": "#E6B83A"
+  },
+  "typography": {
+    "display": "Playfair Display",
+    "tile": "Anton",
+    "handwriting": "Caveat",
+    "body": "Inter"
+  },
+  "motion": {
+    "primary_ease": "power3.out",
+    "camera_drift": "smooth 2D virtual camera pan and zoom across the paper canvas",
+    "cutout_border": "12px die-cut white sticker contour (#F8F4EB) + top-left directional drop shadow"
+  },
+  "visual_rules": [
+    "Clipping illustrations MUST be AI-generated pen-and-ink stipple/cross-hatching with burnt terracotta accent (#C85A28)",
+    "All clippings are processed into die-cut white sticker PNGs (#F8F4EB, 12px contour) so they slide, pop, and rotate cleanly",
+    "Top-left folded FIG. 01-XX badge + Top-right editorial index pill stay consistent across all acts",
+    "Progressive dashed ink arrows (SVG stroke-dashoffset) connect clippings sequentially",
+    "Bottom #1E1E1E rounded subtitle pill with #E6B83A mustard-gold active word synced to Whisper timestamps"
+  ]
+}
