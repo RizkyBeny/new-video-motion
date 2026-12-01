@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Amal sebesar gunung</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute;">
+  <defs>
+    <pattern id="ht-fill" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#1E1E1E"/>
+      <circle cx="2" cy="2" r="1.15" fill="rgba(246,243,234,0.38)"/>
+      <circle cx="5" cy="5" r="0.9" fill="rgba(246,243,234,0.28)"/>
+    </pattern>
+    <filter id="paper-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+</svg>
+  <main id="stage" data-fps="30" data-duration="60.37">
+    <div class="grain-overlay"></div>
+    <div class="crop-mark cm-tl"></div><div class="crop-mark cm-tr"></div>
+    <div class="crop-mark cm-bl"></div><div class="crop-mark cm-br"></div>
+    <div id="camera-rig">
+      <section class="beat" id="beat_1">
+        <div class="beat-el reference-cover" data-delay="0">
+          <div class="reference-title">Segunung pahala<span>.</span></div>
+          <div class="reference-mountain"><img src="icons/icon_01.png" alt="Ilustrasi gunung" /></div>
+          <div class="reference-question">Tapi mengapa bisa jadi debu?</div>
+          <div class="reference-source">RENUNGAN TENTANG AMAL &amp; NIAT</div>
+        </div>
+      </section>
+      <section class="beat" id="beat_2">
+      <div class="beat-el tape-banner bg-amber" data-delay="0.0" style="transform:rotate(-2.0deg);">GUNUNG TIHAMAH</div>
+      <div class="beat-el circle-badge bg-amber" data-delay="0.3"><img src="icons/icon_02.png" alt="icon" /></div>
+      <div class="beat-el serif-stmt" data-delay="0.6">Peringatan untuk kita</div>
+      <div class="beat-el arrow-tag" data-delay="0.9">IBNU MAJAH 4245</div>
+      </section>
+      <section class="beat" id="beat_3">
+      <div class="beat-el tape-banner bg-coral" data-delay="0.0" style="transform:rotate(-2.0deg);">SENDIRIAN</div>
+      <div class="beat-el circle-badge bg-coral" data-delay="0.3"><img src="icons/icon_03.png" alt="icon" /></div>
+      <div class="beat-el serif-stmt" data-delay="0.6">Jaga batas Allah</div>
+      <div class="beat-el arrow-tag" data-delay="0.9">IBNU MAJAH 4245</div>
+      </section>
+      <section class="beat" id="beat_4">
+      <div class="beat-el tape-banner bg-blue" data-delay="0.0" style="transform:rotate(-2.0deg);">NIAT</div>
+      <div class="beat-el circle-badge bg-blue" data-delay="0.3"><img src="icons/icon_04.png" alt="icon" /></div>
+      <div class="beat-el serif-stmt" data-delay="0.6">Perjuangan · ilmu · sedekah</div>
+      <div class="beat-el arrow-tag" data-delay="0.9">MUSLIM 1905a</div>
+      </section>
+      <section class="beat" id="beat_5">
+      <div class="beat-el tape-banner bg-amber" data-delay="0.0" style="transform:rotate(-2.0deg);">UNTUK SIAPA?</div>
+      <div class="beat-el circle-badge bg-amber" data-delay="0.3"><img src="icons/icon_05.png" alt="icon" /></div>
+      <div class="beat-el serif-stmt" data-delay="0.6">Saat sunyi maupun ramai</div>
+      <div class="beat-el arrow-tag" data-delay="0.9">MUHASABAH</div>
+      </section>
+      <section class="beat" id="beat_6">
+      <div class="beat-el tape-banner bg-emerald" data-delay="0.0" style="transform:rotate(-2.0deg);">JANGAN PUTUS ASA</div>
+      <div class="beat-el circle-badge bg-emerald" data-delay="0.3"><img src="icons/icon_06.png" alt="icon" /></div>
+      <div class="beat-el serif-stmt" data-delay="0.6">Kembali dan mohon ampun</div>
+      <div class="beat-el arrow-tag" data-delay="0.9">QS. AZ-ZUMAR 39:53</div>
+      </section>
+      <section class="beat" id="beat_7">
+      <div class="beat-el tape-banner bg-emerald" data-delay="0.0" style="transform:rotate(-2.0deg);">JAGA NIAT</div>
+      <div class="beat-el circle-badge bg-emerald" data-delay="0.3"><img src="icons/icon_07.png" alt="icon" /></div>
+      <div class="beat-el serif-stmt" data-delay="0.6">Mencari rida Allah</div>
+      <div class="beat-el arrow-tag" data-delay="0.9">DALAM SUNYI & RAMAI</div>
+      </section>
+    </div>
+    <div id="subtitle-pill"></div>
+  </main>
+  <audio id="voice" src="../../assets/projects/amal-gunung-jadi-debu/vo.wav" preload="auto"></audio>
+  <script src="timeline.js"></script>
+</body>
+</html>

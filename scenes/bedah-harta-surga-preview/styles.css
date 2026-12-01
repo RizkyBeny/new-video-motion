@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#ededed;color:#151515;font-family:Arial,Helvetica,sans-serif}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse at 50% 43%,#fafafa 5%,#ededed 56%,#c6c6c6 100%)}
+.grain{position:absolute;inset:0;background-image:linear-gradient(to right,rgba(0,0,0,.028) 1px,transparent 1px),linear-gradient(to bottom,rgba(0,0,0,.028) 1px,transparent 1px);background-size:72px 72px;opacity:.48}
+#world{position:absolute;inset:0;transform-origin:50% 50%}
+.frame{position:absolute;inset:0;visibility:hidden;opacity:0}
+.micro,.eyebrow{position:absolute;left:96px;top:200px;font-weight:700;font-size:26px;letter-spacing:.12em;color:#737373}
+.eyebrow{top:280px;left:0;width:100%;text-align:center}
+h1,h2,p{margin:0}
+h1{position:absolute;top:333px;left:80px;right:80px;text-align:center;font-size:125px;letter-spacing:-.06em;line-height:1.02}
+h2{position:absolute;left:96px;top:276px;right:88px;font-size:90px;line-height:1.08;letter-spacing:-.055em}
+.red{background:#d93b34;color:white;padding:0 16px 8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.cover-sub{position:absolute;top:495px;left:0;width:100%;text-align:center;font-size:51px;font-weight:600}
+.asset{position:absolute;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.07);object-fit:contain}
+.cover-scale{width:880px;height:880px;left:110px;top:660px}
+.cover-coins{width:460px;height:460px;left:570px;top:1170px}
+.hourglass{width:740px;height:740px;left:58px;top:730px}
+.years{position:absolute;top:1010px;right:100px;display:flex;flex-direction:column;text-align:center;line-height:1}
+.years b{font-size:176px;letter-spacing:-.08em;color:#d93b34}.years span{font-size:47px;font-weight:700}
+.source{position:absolute;left:96px;bottom:210px;color:#666;font-size:28px}
+.comparison{position:absolute;right:100px;top:1260px;font-size:32px;color:#555;font-weight:600}
+.quote-card{position:absolute;left:120px;top:700px;width:760px;min-height:400px;background:#fafafa;box-shadow:0 20px 50px #0002;padding:60px 70px;transform:rotate(-2deg)}
+.quote-num{font-family:Georgia,serif;color:#d93b34;font-size:36px}.quote-card p{font-size:59px;line-height:1.2;margin:28px 0}.quote-card small{font-size:27px;color:#777}
+.magnify{width:600px;height:600px;left:420px;top:1090px;transform:rotate(-12deg)}
+.hand{width:1060px;height:1060px;left:80px;top:575px}
+.question{position:absolute;left:105px;top:1390px;display:flex;gap:12px;flex-wrap:wrap;align-items:baseline;font-size:44px;line-height:1.35}.question strong{font-size:54px}.question strong:last-child{color:#d93b34}
+.vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,transparent 54%,rgba(0,0,0,.11) 100%)}
+.thought-scale{width:820px;height:820px;left:130px;top:700px}
+.false-label{position:absolute;top:1450px;left:110px;display:flex;gap:22px;align-items:baseline;font-size:51px}.false-label strong{font-size:60px;color:#d93b34}
+.giving-hand{width:1000px;height:1000px;left:90px;top:750px}
+.giving-card{position:absolute;top:620px;left:110px;background:#fafafa;padding:35px 40px;font-size:44px;line-height:1.25;box-shadow:0 12px 35px #0002}.giving-card small{display:block;font-size:25px;margin-top:18px;color:#777}
+.trust-scale{width:840px;height:840px;left:90px;top:600px}.trust-coins{width:400px;height:400px;left:590px;top:1080px}
+.trust-word{position:absolute;left:120px;top:1500px;font-size:60px;font-weight:700;letter-spacing:-.03em}
+.cover-book{width:380px;height:380px;left:20px;top:1480px}
+.hadith-book{width:380px;height:380px;left:490px;top:1350px}
+.thought-pouches{width:830px;height:830px;left:125px;top:700px}
+.context-ledger{width:520px;height:520px;left:40px;top:1200px}
+.giving-box{width:1050px;height:1050px;left:15px;top:790px}
+.trust-ledger{width:880px;height:880px;left:95px;top:650px}

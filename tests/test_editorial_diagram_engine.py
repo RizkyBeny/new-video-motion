@@ -44,7 +44,7 @@ def test_compile_editorial_diagram_scene(tmp_path: Path):
     css = css_p.read_text(encoding="utf-8")
     js = js_p.read_text(encoding="utf-8")
     assert "KENAPA GELISAH?" in html
-    assert "#ECE8DA" in css
+    assert "#EAE5D4" in css
     assert "#EBB523" in css
     assert "Amiri" in css
     assert "window.__seek" in js

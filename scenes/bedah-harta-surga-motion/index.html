@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Harta dan Surga — Continuous Motion</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+</head>
+<body>
+<main id="stage" aria-label="Video harta dan surga">
+  <div id="world">
+    <div class="world-paper"></div>
+    <div class="zone" style="left:0px">
+      <div class="cover-head"><span class="lead">Benarkah</span><br><strong>kaya itu <span class="red">salah?</span></strong><br><span class="cover-sub">Apa kata hadis?</span></div>
+      <img id="scale" class="cutout" src="../../assets/projects/bedah-harta-surga-monochrome/cutouts-rembg/scene-01.png" alt="">
+      <img id="coins" class="cutout" src="../../assets/projects/bedah-harta-surga-monochrome/cutouts-rembg/scene-02.png" alt="">
+      <img id="book" class="cutout" src="../../assets/projects/bedah-harta-surga-monochrome/cutouts-rembg/scene-06.png" alt="">
+    </div>
+    <div class="zone" style="left:1080px">
+      <div class="headline" id="h2"><span class="word" data-at="4.28">Dalam</span> <span class="word" data-at="4.70">riwayat</span><br><span class="word heavy" data-at="4.70">Tirmidzi</span></div>
+      <img id="hourglass" class="cutout" src="../../assets/projects/bedah-harta-surga-monochrome/cutouts-rembg/scene-03.png" alt="">
+      <div class="s2label"><span class="word" data-at="5.64">orang</span> <span class="word heavy" data-at="5.82">fakir</span><br><span class="word" data-at="6.70">masuk</span> <span class="word heavy" data-at="7.00">surga</span><br><span class="word red" data-at="7.44">lebih dahulu</span></div>
+      <div class="stat" id="stat"><b>500</b><span>tahun</span></div><div class="credit" id="source1">Jami‘ at-Tirmidhi 2353</div>
+    </div>
+    <div class="zone" style="left:2160px">
+      <div class="headline" id="h3"><span class="word" data-at="12.04">Apakah</span> <span class="word" data-at="12.82">berarti</span><br><span class="word heavy" data-at="13.58">miskin</span> <span class="word red" data-at="14.28">pasti?</span></div>
+      <img id="pouches" class="cutout" src="../../assets/projects/bedah-harta-surga-monochrome/cutouts-rembg/scene-08.png" alt="">
+      <div class="answer"><span class="word" data-at="16.02">kaya</span> <span class="word heavy" data-at="16.98">terhalang?</span><br><span class="word" data-at="17.98">Tidak</span> <span class="word red" data-at="18.46">sesederhana itu</span></div>
+    </div>
+    <div class="zone" style="left:3240px">
+      <div class="headline" id="h4"><span class="word" data-at="20.12">Para ulama</span><br><span class="word heavy" data-at="22.06">melihat</span> <span class="word red" data-at="22.36">konteks</span></div>
+      <div class="paper-card" id="paper"><span>Riwayat ini dibahas</span><strong> dalam konteks<br>orang beriman</strong><small>Penjelasan ulama · NU Online</small></div>
+      <img id="magnify" class="cutout" src="../../assets/projects/bedah-harta-surga-monochrome/cutouts-rembg/scene-05.png" alt="">
+      <img id="ledger" class="cutout" src="../../assets/projects/bedah-harta-surga-monochrome/cutouts-rembg/scene-07.png" alt="">
+      <div class="ledger-label"><span class="word" data-at="25.34">pertanggungjawaban</span><br><span class="word heavy" data-at="26.28">atas harta</span></div>
+    </div>
+    <div class="zone" style="left:4320px">
+      <div class="headline" id="h5"><span class="word" data-at="27.74">Namun,</span><br><span class="word heavy" data-at="28.78">hadis lain</span> <span class="word" data-at="29.76">memuji</span></div>
+      <div class="small-card" id="source2">Harta digunakan<br><b>di jalan yang benar</b><small>Sunan Ibn Majah 4208 · parafrasa</small></div>
+      <img id="charity" class="cutout" src="../../assets/projects/bedah-harta-surga-monochrome/cutouts-rembg/scene-09.png" alt="">
+      <img id="givinghand" class="cutout" src="../../assets/projects/bedah-harta-surga-monochrome/cutouts-rembg/scene-04.png" alt="">
+      <div class="giving-label"><span class="word" data-at="32.04">digunakan</span><br><span class="word red" data-at="33.18">untuk kebaikan</span></div>
+    </div>
+    <div class="zone" style="left:5400px">
+      <div class="headline" id="h6"><span class="word" data-at="34.46">Jadi,</span><br><span class="word heavy" data-at="35.12">bukan sekadar</span><br><span class="word" data-at="36.84">kaya</span> <span class="word" data-at="37.20">atau</span> <span class="word" data-at="37.44">miskin</span></div>
+      <img id="ledger2" class="cutout" src="../../assets/projects/bedah-harta-surga-monochrome/cutouts-rembg/scene-07.png" alt="">
+      <img id="coins2" class="cutout" src="../../assets/projects/bedah-harta-surga-monochrome/cutouts-rembg/scene-02.png" alt="">
+      <div class="trustline"><span class="word" data-at="38.52">Harta bisa jadi</span><br><span class="word red" data-at="39.50">amanah</span><br><span class="word" data-at="40.88">jalan kebaikan</span></div>
+    </div>
+    <div class="zone" style="left:6480px">
+      <div class="headline" id="h7"><span class="word" data-at="42.62">Pertanyaannya:</span><br><span class="word heavy" data-at="43.68">bagaimana kita</span></div>
+      <img id="hand2" class="cutout" src="../../assets/projects/bedah-harta-surga-monochrome/cutouts-rembg/scene-04.png" alt="">
+      <div class="closing"><span class="word" data-at="44.40">memperoleh</span><br><span class="word" data-at="45.08">dan</span> <span class="word red" data-at="45.24">menggunakan</span><br><span class="word" data-at="45.72">harta itu?</span></div>
+    </div>
+  </div>
+  <div class="vignette"></div>
+</main>
+<audio id="voice" preload="auto" src="../../assets/projects/bedah-harta-surga-monochrome/vo.wav"></audio>
+<script src="timeline.js"></script>
+</body></html>
