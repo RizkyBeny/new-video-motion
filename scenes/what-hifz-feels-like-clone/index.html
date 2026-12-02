@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>What Hifz Feels Like — 1:1 Clone</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+</head>
+<body>
+  <main id="stage" data-fps="30" data-duration="11.5">
+    <div class="top-header" id="topHeader">WHAT HIFZ FEELS LIKE.</div>
+
+    <svg id="world-svg" viewBox="0 0 1080 1920">
+      <defs>
+        <radialGradient id="moonHalo" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#F5E9A8" stop-opacity="0.72"/>
+          <stop offset="45%" stop-color="#E5D47A" stop-opacity="0.24"/>
+          <stop offset="100%" stop-color="#E5D47A" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="spotHalo" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#F5E9A8" stop-opacity="0.34"/>
+          <stop offset="55%" stop-color="#D8C97A" stop-opacity="0.14"/>
+          <stop offset="100%" stop-color="#D8C97A" stop-opacity="0"/>
+        </radialGradient>
+        <filter id="redNeon" x="-40%" y="-60%" width="180%" height="220%">
+          <feGaussianBlur stdDeviation="16" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <filter id="goldGlow" x="-40%" y="-60%" width="180%" height="220%">
+          <feGaussianBlur stdDeviation="14" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+
+      <!-- Fixed night sky stars & moon -->
+      <g id="sky-layer">
+        <path d="M220 420 L224 430 L234 434 L224 438 L220 448 L216 438 L206 434 L216 430 Z" fill="#D5C87C" opacity="0.65"/>
+        <path d="M460 350 L463 357 L470 360 L463 363 L460 370 L457 363 L450 360 L457 357 Z" fill="#D5C87C" opacity="0.5"/>
+        <path d="M620 490 L623 497 L630 500 L623 503 L620 510 L617 503 L610 500 L617 497 Z" fill="#D5C87C" opacity="0.55"/>
+        <path d="M910 560 L913 567 L920 570 L913 573 L910 580 L907 573 L900 570 L907 567 Z" fill="#D5C87C" opacity="0.5"/>
+        <path d="M310 690 L312 695 L317 697 L312 699 L310 704 L308 699 L303 697 L308 695 Z" fill="#D5C87C" opacity="0.45"/>
+        <circle cx="810" cy="460" r="145" fill="url(#moonHalo)"/>
+        <circle cx="810" cy="460" r="24" fill="#F5E9A8"/>
+      </g>
+
+      <!-- Camera-tracked scrolling world -->
+      <g id="camera-world" style="transform-origin: 540px 1180px;">
+        <!-- Continuous Terrain: uphill -> crest -> downhill -> flat -> 90 deg cliff wall -->
+        <path id="terrain-fill" d="M -1200 1320 L 200 1240 L 1100 940 Q 1340 865 1540 945 L 2220 1265 Q 2380 1320 2580 1320 L 2980 1320 L 2980 -820 L 6400 -820 L 6400 4800 L -1200 4800 Z" fill="#09241D"/>
+        <path id="terrain-stroke" d="M -1200 1320 L 200 1240 L 1100 940 Q 1340 865 1540 945 L 2220 1265 Q 2380 1320 2580 1320 L 2980 1320 L 2980 -820 L 6400 -820" fill="none" stroke="#C5D4C9" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <!-- Road Signs along the route -->
+        <g id="sign-juz1">
+          <line x1="250" y1="1222" x2="250" y2="1080" stroke="#C5D4C9" stroke-width="3"/>
+          <rect x="172" y="1012" width="156" height="68" rx="8" fill="#061411" stroke="#F3EED9" stroke-width="3"/>
+          <text x="250" y="1057" text-anchor="middle" fill="#F3EED9" font-family="Inter, sans-serif" font-size="34" font-weight="800">JUZ 1</text>
+        </g>
+        <g id="sign-juz2">
+          <line x1="780" y1="1046" x2="780" y2="904" stroke="#C5D4C9" stroke-width="3"/>
+          <rect x="698" y="836" width="164" height="68" rx="8" fill="#061411" stroke="#F3EED9" stroke-width="3"/>
+          <text x="780" y="881" text-anchor="middle" fill="#F3EED9" font-family="Inter, sans-serif" font-size="34" font-weight="800">JUZ 2</text>
+        </g>
+        <g id="sign-juz27">
+          <line x1="1580" y1="964" x2="1580" y2="822" stroke="#C5D4C9" stroke-width="3"/>
+          <rect x="1488" y="754" width="184" height="68" rx="8" fill="#061411" stroke="#F3EED9" stroke-width="3"/>
+          <text x="1580" y="799" text-anchor="middle" fill="#F3EED9" font-family="Inter, sans-serif" font-size="34" font-weight="800">JUZ 27</text>
+        </g>
+        <g id="sign-juz29">
+          <line x1="1940" y1="1134" x2="1940" y2="992" stroke="#C5D4C9" stroke-width="3"/>
+          <rect x="1848" y="924" width="184" height="68" rx="8" fill="#061411" stroke="#F3EED9" stroke-width="3"/>
+          <text x="1940" y="969" text-anchor="middle" fill="#F3EED9" font-family="Inter, sans-serif" font-size="34" font-weight="800">JUZ 29</text>
+        </g>
+        <g id="sign-juz30">
+          <line x1="2260" y1="1282" x2="2260" y2="1140" stroke="#C5D4C9" stroke-width="3"/>
+          <rect x="2168" y="1072" width="184" height="68" rx="8" fill="#061411" stroke="#F3EED9" stroke-width="3"/>
+          <text x="2260" y="1117" text-anchor="middle" fill="#F3EED9" font-family="Inter, sans-serif" font-size="34" font-weight="800">JUZ 30</text>
+        </g>
+        <g id="sign-hafiz" filter="url(#goldGlow)">
+          <line x1="2540" y1="1320" x2="2540" y2="1180" stroke="#F4D77B" stroke-width="3"/>
+          <rect x="2442" y="1112" width="196" height="68" rx="10" fill="#F4D77B" stroke="#FFF6D6" stroke-width="3"/>
+          <text x="2540" y="1157" text-anchor="middle" fill="#061411" font-family="Inter, sans-serif" font-size="34" font-weight="800">HAFIZ!</text>
+        </g>
+        <g id="sign-revision" filter="url(#redNeon)">
+          <line x1="3300" y1="-820" x2="3300" y2="-910" stroke="#FF7B5C" stroke-width="6"/>
+          <rect x="2990" y="-1085" width="620" height="175" rx="18" fill="rgba(218, 68, 42, 0.34)" stroke="#FF7B5C" stroke-width="6"/>
+          <text x="3300" y="-965" text-anchor="middle" fill="#FFE6DE" font-family="Inter, sans-serif" font-size="104" font-weight="800" letter-spacing="5">REVISION</text>
+        </g>
+
+        <!-- Cyclist + Spotlight Group -->
+        <g id="cyclist-rig" transform="translate(260, 1220)">
+          <circle cx="0" cy="-65" r="245" fill="url(#spotHalo)"/>
+
+          <!-- Speed lines (downhill only) -->
+          <g id="speed-lines" opacity="0" stroke="#C5D4C9" stroke-width="2" stroke-linecap="round">
+            <line x1="-185" y1="-115" x2="-95" y2="-115"/>
+            <line x1="-215" y1="-75" x2="-115" y2="-75"/>
+            <line x1="-165" y1="-35" x2="-85" y2="-35"/>
+          </g>
+
+          <g id="bike-body" style="transform-origin: -38px -28px;">
+            <!-- Wheels -->
+            <circle cx="-38" cy="-28" r="28" fill="none" stroke="#F3EED9" stroke-width="5"/>
+            <circle cx="42" cy="-28" r="28" fill="none" stroke="#F3EED9" stroke-width="5"/>
+            <!-- Frame -->
+            <path d="M-38 -28 L-4 -66 L30 -66 L42 -28 M-4 -66 L4 -28 L-38 -28 M26 -78 L36 -78" fill="none" stroke="#F3EED9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+            <!-- Rider Pose 1: Uphill Leaning Forward + Sweat -->
+            <g id="pose-uphill">
+              <path d="M-12 -66 L10 -122 L28 -78" fill="none" stroke="#F3EED9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M-12 -66 L-4 -36" fill="none" stroke="#F3EED9" stroke-width="9" stroke-linecap="round"/>
+              <circle cx="18" cy="-148" r="18" fill="#F3EED9"/>
+              <rect x="3" y="-176" width="32" height="16" rx="2" transform="rotate(14 19 -168)" fill="#F3EED9"/>
+              <g id="sweat-drops" fill="#7FA6B8">
+                <circle cx="-12" cy="-146" r="5"/>
+                <circle cx="-25" cy="-136" r="4"/>
+                <circle cx="-36" cy="-124" r="3"/>
+              </g>
+            </g>
+
+            <!-- Rider Pose 2: Downhill Wheelie Hands Up -->
+            <g id="pose-wheelie" opacity="0">
+              <path d="M-14 -66 L-28 -124" fill="none" stroke="#F3EED9" stroke-width="9" stroke-linecap="round"/>
+              <path d="M-28 -124 L-44 -162 M-22 -120 L-12 -162" fill="none" stroke="#F3EED9" stroke-width="8" stroke-linecap="round"/>
+              <path d="M-14 -66 L16 -52" fill="none" stroke="#F3EED9" stroke-width="9" stroke-linecap="round"/>
+              <circle cx="-32" cy="-152" r="18" fill="#F3EED9"/>
+              <rect x="-50" y="-180" width="32" height="16" rx="2" transform="rotate(-18 -34 -172)" fill="#F3EED9"/>
+            </g>
+
+            <!-- Rider Pose 3: Calm Upright Stop -->
+            <g id="pose-calm" opacity="0">
+              <path d="M-10 -66 L-6 -126 L26 -80" fill="none" stroke="#F3EED9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M-10 -66 L-6 -32" fill="none" stroke="#F3EED9" stroke-width="9" stroke-linecap="round"/>
+              <circle cx="-4" cy="-152" r="18" fill="#F3EED9"/>
+              <rect x="-20" y="-180" width="32" height="16" rx="2" fill="#F3EED9"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </svg>
+
+    <div class="prompt-box" id="promptBox">
+      <div class="prompt-title">Which Juz made you tired?</div>
+      <div class="prompt-sub">Comment below</div>
+    </div>
+
+    <div class="end-card" id="endCard">
+      <div class="end-handle">@hifz.mindset</div>
+      <div class="end-tagline">SMALL STEPS. EVERY DAY.</div>
+    </div>
+  </main>
+  <script src="timeline.js"></script>
+</body>
+</html>

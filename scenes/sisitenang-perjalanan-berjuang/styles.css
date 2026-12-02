@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@500;600;700;800&family=Patrick+Hand&display=swap');
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; width: 1080px; height: 1920px;
+  overflow: hidden; background: #061411; color: #F3EED9;
+  font-family: 'Inter', sans-serif;
+}
+#stage {
+  position: relative; width: 1080px; height: 1920px; overflow: hidden;
+  background: radial-gradient(circle at 50% 35%, #0c241d 0%, #061411 72%, #040d0b 100%);
+}
+#stage.theme-sisi_tenang_dark {
+  background: radial-gradient(circle at 50% 40%, rgba(16, 44, 76, 0.55) 0%, #000000 68%);
+  color: #EDEDEB;
+}
+#stage.theme-sisi_tenang_dark .top-header { font-family: 'Inter', sans-serif; color: #858A91; font-size: 24px; letter-spacing: 4px; }
+#stage.theme-sisi_tenang_dark .prompt-title { font-family: 'Patrick Hand', cursive; color: #EDEDEB; font-size: 66px; }
+#stage.theme-sisi_tenang_dark .prompt-sub { font-family: 'Patrick Hand', cursive; color: #D96B52; font-size: 38px; }
+#stage.theme-sisi_tenang_dark .end-card { background: rgba(0, 0, 0, 0.90); }
+#stage.theme-sisi_tenang_dark .end-handle { font-family: 'Patrick Hand', cursive; color: #EDEDEB; font-size: 80px; }
+#stage.theme-sisi_tenang_dark .end-tagline { font-family: 'Inter', sans-serif; color: #D96B52; font-size: 22px; letter-spacing: 4px; }
+#world-svg {
+  position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: visible;
+}
+.top-header {
+  position: absolute; top: 155px; left: 0; right: 0; text-align: center;
+  font-family: 'Inter', sans-serif; font-size: 28px; font-weight: 600;
+  letter-spacing: 6px; text-transform: uppercase; color: #F3EED9; opacity: 0.92; z-index: 20;
+}
+.prompt-box {
+  position: absolute; bottom: 260px; left: 0; right: 0; text-align: center;
+  opacity: 0; z-index: 25;
+}
+.prompt-title {
+  font-family: 'Cormorant Garamond', Georgia, serif; font-size: 64px; font-weight: 600;
+  color: #F3EED9; line-height: 1.1;
+}
+.prompt-sub {
+  font-family: 'Inter', sans-serif; font-size: 28px; font-weight: 500;
+  color: #C7D1C9; margin-top: 10px; letter-spacing: 0.5px;
+}
+.end-card {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; background: rgba(4, 13, 11, 0.88);
+  opacity: 0; z-index: 30;
+}
+.end-handle {
+  font-family: 'Cormorant Garamond', Georgia, serif; font-size: 76px; font-weight: 700;
+  color: #F3EED9; letter-spacing: 1px;
+}
+.end-tagline {
+  font-family: 'Inter', sans-serif; font-size: 24px; font-weight: 600;
+  letter-spacing: 5px; color: #D5C89E; margin-top: 14px;
+}

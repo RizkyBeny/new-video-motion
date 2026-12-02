@@ -1,0 +1,160 @@
+{
+  "account": "@sisitenang",
+  "formats": {
+    "morning": {
+      "series": "1 MENIT TENANG",
+      "theme": "light",
+      "duration_target_sec": [60, 80],
+      "cta_action": "SAVE",
+      "purpose": "Masalah spesifik pagi ini + 1 doa / 1 ayat + ajakan save"
+    },
+    "night": {
+      "series": "1 MENIT JEDA",
+      "theme": "dark",
+      "duration_target_sec": [45, 60],
+      "cta_action": "KOMEN",
+      "purpose": "Muhasabah capeknya hari ini + kalimat penenang + ajakan komen sebelum tidur tenang"
+    }
+  },
+  "weekly_workflow": {
+    "sunday_night": "Pilih 7 topik pagi + 7 topik malam dari kalender",
+    "monday": "Produksi 3 video pagi sekaligus",
+    "wednesday": "Produksi 3 video pagi berikutnya",
+    "evening_batch": "Produksi 2 video malam sekaligus untuk stok"
+  },
+  "schedule": [
+    {
+      "day": 1,
+      "morning": {
+        "slug": "h1-pagi-rezeki-seret",
+        "topic": "Doa saat rezeki terasa seret padahal udah usaha",
+        "hook": "Udah jualan, udah ngelamar kerja, tapi kok rezeki masih segitu-gitu aja?",
+        "pain": "Sudah kerja keras jualan dan melamar kerja setiap hari, tapi rezeki terasa jalan di tempat.",
+        "remedy": "Doa pagi bakda Subuh Nabi ﷺ (HR. Ibnu Majah 925 · Shahih): Allāhumma innī as'aluka 'ilman nāfi'an, wa rizqan ṭayyiban, wa 'amalan mutaqabbalan.",
+        "cta": "SAVE untuk dibaca ulang besok pagi bakda Subuh"
+      },
+      "night": {
+        "slug": "h1-malam-bukan-gagal",
+        "topic": "Kamu bukan gagal, kamu lagi ditunda",
+        "hook": "Hari ini kamu ngerasa gagal lagi ya? Sini duduk dulu sebentar...",
+        "pain": "Merasa gagal lagi hari ini, capek mental, dan menyalahkan diri sendiri sebelum tidur.",
+        "remedy": "QS. Al-Baqarah: 216 — boleh jadi kamu membenci sesuatu, padahal itu amat baik bagimu.",
+        "cta": "KOMEN 'AAMIIN' sebelum tidur tenang malam ini"
+      }
+    },
+    {
+      "day": 2,
+      "morning": {
+        "slug": "h2-pagi-hati-tidak-iri",
+        "topic": "Doa biar hati nggak iri lihat orang lain sukses",
+        "hook": "Capek ya, buka HP isinya orang lain yang udah sukses duluan?",
+        "pain": "Hati terasa sempit dan minder tiap pagi melihat pencapaian orang lain di media sosial.",
+        "remedy": "QS. Al-Hasyr: 10 — Ya Tuhan kami, janganlah Engkau tanamkan kedengkian dalam hati kami.",
+        "cta": "SAVE sebagai pengingat saat hati mulai membandingkan"
+      },
+      "night": {
+        "slug": "h2-malam-bab-hidup",
+        "topic": "Jangan bandingkan bab 1-mu dengan bab 20 orang lain",
+        "hook": "Sebelum tidur, berhenti bandingin hidupmu sama orang lain...",
+        "pain": "Sulit tidur karena terus membandingkan proses awal diri dengan hasil akhir orang lain.",
+        "remedy": "QS. Al-Isra': 84 — tiap orang beramal sesuai ketetapan dan fasenya masing-masing.",
+        "cta": "KOMEN 'TENANG' jika malam ini kamu memilih berdamai dengan prosesmu"
+      }
+    },
+    {
+      "day": 3,
+      "morning": {
+        "slug": "h3-pagi-tekanan-kerja",
+        "topic": "Doa untuk yang lagi dikejar deadline & dimarahin bos",
+        "hook": "Pagi ini udah sesak duluan karena kerjaan? Baca ini dulu...",
+        "pain": "Dada sesak sejak pagi karena tekanan deadline, target, dan omelan atasan.",
+        "remedy": "Doa Nabi Musa (QS. Thaha: 25-26) — Rabbisyrah lī ṣadrī wa yassir lī amrī.",
+        "cta": "SAVE biar bisa dibaca sebelum mulai kerja"
+      },
+      "night": {
+        "slug": "h3-malam-allah-tidak-tidur",
+        "topic": "Allah tidak tidur, Dia yang jaga rezekimu saat kamu tidur",
+        "hook": "Kamu tidur, tapi rezekimu tidak ikut tidur...",
+        "pain": "Cemas memikirkan pekerjaan dan esok hari sampai susah memejamkan mata.",
+        "remedy": "QS. Al-Baqarah: 255 (Ayat Kursi) — Allah tidak pernah mengantuk dan tidak pernah tidur.",
+        "cta": "KOMEN 'AAMIIN' dan titipkan lelahmu pada Allah malam ini"
+      }
+    },
+    {
+      "day": 4,
+      "morning": {
+        "slug": "h4-pagi-doa-orang-tua",
+        "topic": "Doa untuk orang tua yang lagi sakit / lagi susah",
+        "hook": "Pagi ini kamu kepikiran orang tuamu lagi ya?",
+        "pain": "Hati gelisah memikirkan kesehatan atau kesusahan orang tua dari kejauhan.",
+        "remedy": "QS. Al-Isra': 24 — Rabbirḥamhumā kamā rabbayānī ṣaghīrā.",
+        "cta": "SAVE supaya selalu ingat mendoakan mereka tiap pagi"
+      },
+      "night": {
+        "slug": "h4-malam-maafkan-hari-ini",
+        "topic": "Maafkan hari ini, maafkan dirimu sendiri",
+        "hook": "Hari ini kamu banyak salah? Udah, jangan dibawa tidur...",
+        "pain": "Menyesali kesalahan hari ini dan membawa beban rasa bersalah ke tempat tidur.",
+        "remedy": "QS. Az-Zumar: 53 — jangan berputus asa dari rahmat Allah, Dia mengampuni semua dosa.",
+        "cta": "KOMEN 'ASTAGHFIRULLAH' untuk melepas beban sebelum tidur"
+      }
+    },
+    {
+      "day": 5,
+      "morning": {
+        "slug": "h5-pagi-waktu-mustajab-jumat",
+        "topic": "Waktu mustajab Jumat yang sering kita lewatkan",
+        "hook": "Ada 1 jam di hari Jumat yang doamu hampir pasti dikabulkan, tapi kita sering kelewat...",
+        "pain": "Sering melewati hari Jumat tanpa sadar ada satu waktu emas pengabulan doa.",
+        "remedy": "HR. Bukhari 935 · Shahih — waktu antara Ashar hingga terbenam matahari di hari Jumat.",
+        "cta": "SAVE sekarang sebagai pengingat nanti sore bakda Ashar"
+      },
+      "night": {
+        "slug": "h5-malam-bersihkan-hati-jumat",
+        "topic": "Bersihkan hati sebelum Jumat berakhir",
+        "hook": "Sebelum Jumat ini habis, ada 1 hal yang harus kamu lepas...",
+        "pain": "Masih menyimpan ganjalan dan kekecewaan di hati hingga penghujung hari Jumat.",
+        "remedy": "Doa sebelum tidur (HR. Bukhari 6314) & keutamaan memaafkan sebelum terlelap.",
+        "cta": "KOMEN 'IKHLAS' untuk menutup Jumat ini dengan hati bersih"
+      }
+    },
+    {
+      "day": 6,
+      "morning": {
+        "slug": "h6-pagi-tahan-amarah-keluarga",
+        "topic": "Doa biar tidak gampang marah sama pasangan / anak",
+        "hook": "Pagi ini udah emosi duluan sama pasangan? Tahan dulu, baca ini...",
+        "pain": "Mudah terpancing emosi sejak pagi kepada pasangan atau anak di rumah.",
+        "remedy": "HR. Bukhari 6116 · Shahih — Lā taghḍab (jangan marah) + Ta'awudz penenang amarah.",
+        "cta": "SAVE untuk pengingat saat dada mulai panas di rumah"
+      },
+      "night": {
+        "slug": "h6-malam-rumah-tenang",
+        "topic": "Rumah yang tenang itu bukan yang besar, tapi yang hatinya lapang",
+        "hook": "Rumahmu tidak perlu besar untuk bisa tenang...",
+        "pain": "Merasa rumah belum cukup nyaman atau lelah dengan hiruk-pikuk urusan rumah tangga.",
+        "remedy": "QS. Ar-Rum: 21 — Allah jadikan keluarga sebagai sumber sakinah dan kasih sayang.",
+        "cta": "KOMEN 'AAMIIN' untuk mendoakan ketenangan rumahmu malam ini"
+      }
+    },
+    {
+      "day": 7,
+      "morning": {
+        "slug": "h7-pagi-merasa-sendirian",
+        "topic": "Doa saat kamu merasa sendirian dan tidak ada yang peduli",
+        "hook": "Ngerasa berjuang sendirian? Video ini buat kamu...",
+        "pain": "Merasa berjuang sendirian, tidak dipahami, dan tidak punya tempat bersandar.",
+        "remedy": "QS. At-Taubah: 40 — Lā taḥzan innallāha ma'anā (jangan bersedih, Allah bersama kita).",
+        "cta": "SAVE sebagai pengingat bahwa kamu tidak pernah benar-benar sendiri"
+      },
+      "night": {
+        "slug": "h7-malam-bertahan-seminggu",
+        "topic": "1 minggu ini kamu sudah bertahan sejauh ini, itu sudah hebat",
+        "hook": "Coba lihat ke belakang, seminggu ini kamu sudah melewati banyak hal...",
+        "pain": "Merasa pencapaian seminggu ini kurang dan lupa menghargai ketahanan diri sendiri.",
+        "remedy": "QS. Al-Baqarah: 286 — Allah tidak membebani seseorang melainkan sesuai kesanggupannya.",
+        "cta": "KOMEN 'ALHAMDULILLAH' untuk menutup minggu ini dengan syukur"
+      }
+    }
+  ]
+}
