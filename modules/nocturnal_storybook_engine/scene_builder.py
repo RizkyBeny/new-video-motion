@@ -33,6 +33,15 @@ VignetteKind = Literal[
     "burdened_traveler",
     "halal_scale",
     "self_reliance_break",
+    "saved_phone_morning",
+    "hurry_clock_bills",
+    "three_steps_notebook",
+    "subuh_dawn_sajadah",
+    "debt_paper_birds",
+    "phone_aside_breath",
+    "opening_dawn_gate",
+    "save_bookmark_badge",
+    "empty_stall_morning",
 ]
 
 GlowMood = Literal["navy", "slate", "sepia", "indigo", "sunrise", "parchment", "sage", "amber"]
@@ -85,7 +94,17 @@ def _svg_vignette(kind: VignetteKind, theme: Literal["dark", "light"] = "dark") 
         <linearGradient id="stoneGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#DDD5C8"/><stop offset="100%" stop-color="#ACA295"/></linearGradient>
       </defs>"""
 
-    upward_kinds = {"deep_pearl", "golden_tree", "night_terrace", "pure_vessel", "morning_tree_birds", "self_reliance_break"}
+    upward_kinds = {
+        "deep_pearl",
+        "golden_tree",
+        "night_terrace",
+        "pure_vessel",
+        "morning_tree_birds",
+        "self_reliance_break",
+        "subuh_dawn_sajadah",
+        "debt_paper_birds",
+        "phone_aside_breath",
+    }
     is_upward = kind in upward_kinds
     is_light = theme == "light"
 
@@ -442,6 +461,140 @@ def _svg_vignette(kind: VignetteKind, theme: Literal["dark", "light"] = "dark") 
       </g>
       <circle class="halo-pulse" cx="350" cy="378" r="42" fill="#FDE6A8" opacity="0.78" filter="url(#softOrbBlur)"/>
       <path class="chain-spark" d="M350 326 V430 M302 378 H398 M318 346 L382 410 M382 346 L318 410" stroke="#C85A42" stroke-width="2.6" stroke-linecap="round"/>
+    """
+    elif kind == "saved_phone_morning":
+        body = """
+      <ellipse class="fill-layer" cx="350" cy="480" rx="185" ry="12" fill="rgba(30, 36, 43, 0.11)"/>
+      <rect class="fill-layer" x="125" y="472" width="450" height="16" rx="4" fill="url(#warmWoodGrad)" stroke="#1E242B" stroke-width="1.6"/>
+      <g class="whale-bob">
+        <rect class="fill-layer" x="268" y="218" width="164" height="254" rx="22" fill="#2A3038" stroke="#1E242B" stroke-width="2.0"/>
+        <rect class="fill-layer" x="280" y="236" width="140" height="214" rx="12" fill="url(#skyWashGrad)" stroke="#1E242B" stroke-width="1.3"/>
+        <line x1="330" y1="227" x2="370" y2="227" stroke="#7A736A" stroke-width="2.5" stroke-linecap="round"/>
+        <path class="fill-layer" d="M322 276 H378 V352 L350 332 L322 352 Z" fill="url(#terracottaGrad)" stroke="#1E242B" stroke-width="1.8" stroke-linejoin="round"/>
+        <circle class="halo-pulse" cx="350" cy="312" r="34" fill="#FDE6A8" opacity="0.55" filter="url(#softOrbBlur)"/>
+        <path class="draw-line" d="M302 384 H398 M312 406 H388 M326 428 H374" fill="none" stroke="#1E242B" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+      </g>
+      <g class="fill-layer">
+        <rect x="466" y="428" width="42" height="44" rx="5" fill="url(#terracottaGrad)" stroke="#1E242B" stroke-width="1.6"/>
+        <path d="M508 438 H520 A7 7 0 0 1 520 456 H508" fill="none" stroke="#1E242B" stroke-width="1.6"/>
+      </g>
+      <path class="steam-rise" d="M480 416 Q488 398 480 382 M496 416 Q504 398 496 382" fill="none" stroke="#C87A28" stroke-width="1.6" stroke-linecap="round"/>
+    """
+    elif kind == "hurry_clock_bills":
+        body = """
+      <ellipse class="fill-layer" cx="350" cy="480" rx="195" ry="12" fill="rgba(30, 36, 43, 0.11)"/>
+      <path class="draw-line" d="M115 474 Q350 470 585 474" fill="none" stroke="#1E242B" stroke-width="1.8" stroke-linecap="round"/>
+      <g class="fill-layer">
+        <rect x="178" y="416" width="126" height="58" rx="4" transform="rotate(-8 241 445)" fill="url(#parchmentGrad)" stroke="#1E242B" stroke-width="1.6"/>
+        <rect x="192" y="402" width="126" height="58" rx="4" transform="rotate(4 255 431)" fill="url(#stoneGrad)" stroke="#1E242B" stroke-width="1.6"/>
+        <line x1="212" y1="420" x2="292" y2="424" stroke="#C85A42" stroke-width="2" stroke-linecap="round"/>
+        <line x1="212" y1="436" x2="276" y2="440" stroke="#7A736A" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+      <g class="fill-layer">
+        <circle cx="420" cy="346" r="76" fill="url(#parchmentGrad)" stroke="#1E242B" stroke-width="2.2"/>
+        <circle cx="420" cy="346" r="64" fill="#FFFFFF" fill-opacity="0.7" stroke="#C85A42" stroke-width="1.3" stroke-dasharray="3 7"/>
+        <line x1="420" y1="346" x2="420" y2="302" stroke="#1E242B" stroke-width="3.2" stroke-linecap="round"/>
+        <line class="clock-hand" style="transform-origin:420px 346px;" x1="420" y1="346" x2="458" y2="362" stroke="#C85A42" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="420" cy="346" r="6" fill="#C85A42"/>
+      </g>
+      <path class="draw-line" d="M352 252 Q380 234 408 244 M466 254 Q492 272 498 298" fill="none" stroke="#C85A42" stroke-width="2" stroke-linecap="round"/>
+    """
+    elif kind == "three_steps_notebook":
+        body = """
+      <ellipse class="fill-layer" cx="350" cy="482" rx="190" ry="12" fill="rgba(30, 36, 43, 0.11)"/>
+      <path class="fill-layer" d="M192 256 H508 A14 14 0 0 1 522 270 V464 A14 14 0 0 1 508 478 H192 A14 14 0 0 1 178 464 V270 A14 14 0 0 1 192 256 Z" fill="url(#parchmentGrad)" stroke="#1E242B" stroke-width="2.0"/>
+      <line class="draw-line" x1="224" y1="256" x2="224" y2="478" stroke="#C85A42" stroke-width="1.6" opacity="0.65"/>
+      <g class="fill-layer">
+        <circle cx="268" cy="316" r="18" fill="url(#goldMetalGrad)" stroke="#1E242B" stroke-width="1.5"/>
+        <text x="268" y="323" text-anchor="middle" fill="#1E242B" font-family="Inter, sans-serif" font-size="18" font-weight="800">1</text>
+        <line x1="304" y1="316" x2="476" y2="316" stroke="#1E242B" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="268" cy="372" r="18" fill="url(#goldMetalGrad)" stroke="#1E242B" stroke-width="1.5"/>
+        <text x="268" y="379" text-anchor="middle" fill="#1E242B" font-family="Inter, sans-serif" font-size="18" font-weight="800">2</text>
+        <line x1="304" y1="372" x2="458" y2="372" stroke="#1E242B" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="268" cy="428" r="18" fill="url(#terracottaGrad)" stroke="#1E242B" stroke-width="1.5"/>
+        <text x="268" y="435" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="18" font-weight="800">3</text>
+        <line x1="304" y1="428" x2="442" y2="428" stroke="#1E242B" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+    """
+    elif kind == "subuh_dawn_sajadah":
+        body = """
+      <ellipse class="fill-layer" cx="350" cy="486" rx="215" ry="12" fill="rgba(30, 36, 43, 0.11)"/>
+      <path class="fill-layer" d="M165 442 V282 Q350 158 535 282 V442 Z" fill="url(#skyWashGrad)" stroke="#1E242B" stroke-width="1.8" stroke-linejoin="round"/>
+      <path class="draw-line" d="M115 442 Q350 438 585 442" fill="none" stroke="#1E242B" stroke-width="1.9" stroke-linecap="round"/>
+      <g class="fill-layer">
+        <polygon points="182,446 438,446 482,512 138,512" fill="url(#terracottaGrad)" stroke="#1E242B" stroke-width="1.8" stroke-linejoin="round"/>
+        <polygon points="204,456 418,456 450,500 172,500" fill="none" stroke="#F9DF96" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M275 500 V476 Q310 458 345 476 V500" fill="none" stroke="#F9DF96" stroke-width="1.4"/>
+      </g>
+      <circle class="halo-pulse" cx="350" cy="306" r="46" fill="#FDE6A8" opacity="0.65" filter="url(#softOrbBlur)"/>
+    """
+    elif kind == "debt_paper_birds":
+        body = """
+      <ellipse class="fill-layer" cx="350" cy="482" rx="185" ry="11" fill="rgba(30, 36, 43, 0.10)"/>
+      <path class="draw-line" d="M125 474 Q350 470 575 474" fill="none" stroke="#1E242B" stroke-width="1.7" stroke-linecap="round"/>
+      <rect class="fill-layer" x="235" y="430" width="130" height="44" rx="4" fill="url(#stoneGrad)" stroke="#1E242B" stroke-width="1.6"/>
+      <g class="cloud-drift">
+        <polygon class="fill-layer" points="285,356 335,326 318,368" fill="url(#parchmentGrad)" stroke="#1E242B" stroke-width="1.6" stroke-linejoin="round"/>
+        <polygon class="fill-layer" points="335,326 378,342 318,368" fill="url(#goldMetalGrad)" stroke="#1E242B" stroke-width="1.6" stroke-linejoin="round"/>
+        <polygon class="fill-layer" points="382,258 432,226 414,270" fill="url(#parchmentGrad)" stroke="#1E242B" stroke-width="1.6" stroke-linejoin="round"/>
+        <polygon class="fill-layer" points="432,226 476,244 414,270" fill="url(#goldMetalGrad)" stroke="#1E242B" stroke-width="1.6" stroke-linejoin="round"/>
+      </g>
+      <path class="draw-line" d="M300 426 Q320 392 312 372 M352 318 Q384 292 396 272" fill="none" stroke="#C85A42" stroke-width="1.6" stroke-dasharray="5 6" stroke-linecap="round"/>
+    """
+    elif kind == "phone_aside_breath":
+        body = """
+      <ellipse class="fill-layer" cx="350" cy="482" rx="205" ry="12" fill="rgba(30, 36, 43, 0.10)"/>
+      <path class="draw-line" d="M110 474 Q350 470 590 474" fill="none" stroke="#1E242B" stroke-width="1.8" stroke-linecap="round"/>
+      <g class="fill-layer">
+        <path d="M268 474 Q276 412 332 410 Q388 412 396 474 Z" fill="url(#sageCanopyGrad)" stroke="#1E242B" stroke-width="1.9" stroke-linejoin="round"/>
+        <circle cx="332" cy="370" r="32" fill="#EFE4D6" stroke="#1E242B" stroke-width="1.9"/>
+        <path d="M304 364 Q314 336 336 336 Q358 336 362 364" fill="#3B3F46" stroke="#1E242B" stroke-width="1.4"/>
+      </g>
+      <g class="fill-layer">
+        <polygon points="452,474 522,456 544,474" fill="#2A3038" stroke="#1E242B" stroke-width="1.6" stroke-linejoin="round"/>
+        <line x1="478" y1="444" x2="504" y2="418" stroke="#C85A42" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="478" y1="418" x2="504" y2="444" stroke="#C85A42" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+      <circle class="halo-pulse" cx="332" cy="382" r="56" fill="#FDE6A8" opacity="0.48" filter="url(#softOrbBlur)"/>
+    """
+    elif kind == "opening_dawn_gate":
+        body = """
+      <ellipse class="fill-layer" cx="350" cy="482" rx="205" ry="12" fill="rgba(30, 36, 43, 0.10)"/>
+      <path class="fill-layer" d="M196 474 V276 Q350 172 504 276 V474 Z" fill="url(#parchmentGrad)" stroke="#1E242B" stroke-width="2.0" stroke-linejoin="round"/>
+      <path class="fill-layer" d="M242 474 V298 A108 108 0 0 1 458 298 V474 Z" fill="url(#skyWashGrad)" stroke="#1E242B" stroke-width="1.8"/>
+      <path class="fill-layer" d="M242 474 L298 446 V282 L242 298 Z" fill="url(#warmWoodGrad)" stroke="#1E242B" stroke-width="1.6" stroke-linejoin="round"/>
+      <path class="fill-layer" d="M458 474 L402 446 V282 L458 298 Z" fill="url(#warmWoodGrad)" stroke="#1E242B" stroke-width="1.6" stroke-linejoin="round"/>
+      <path class="fill-layer" d="M326 474 Q338 424 350 404 Q362 424 374 474 Z" fill="url(#goldMetalGrad)" opacity="0.72"/>
+      <path class="draw-line" d="M115 474 Q350 470 585 474" fill="none" stroke="#1E242B" stroke-width="1.9" stroke-linecap="round"/>
+    """
+    elif kind == "save_bookmark_badge":
+        body = """
+      <ellipse class="fill-layer" cx="350" cy="482" rx="165" ry="11" fill="rgba(30, 36, 43, 0.10)"/>
+      <path class="draw-line" d="M135 474 Q350 470 565 474" fill="none" stroke="#1E242B" stroke-width="1.7" stroke-linecap="round"/>
+      <g class="whale-bob">
+        <path class="fill-layer" d="M276 238 H424 V448 L350 392 L276 448 Z" fill="url(#terracottaGrad)" stroke="#1E242B" stroke-width="2.2" stroke-linejoin="round"/>
+        <path class="draw-line" d="M294 256 H406 V416 L350 374 L294 416 Z" fill="none" stroke="#F9DF96" stroke-width="1.5"/>
+        <circle class="halo-pulse" cx="350" cy="332" r="52" fill="#FDE6A8" opacity="0.52" filter="url(#softOrbBlur)"/>
+      </g>
+    """
+    elif kind == "empty_stall_morning":
+        body = """
+      <ellipse class="fill-layer" cx="350" cy="484" rx="225" ry="12" fill="rgba(30, 36, 43, 0.11)"/>
+      <path class="draw-line" d="M105 476 Q350 472 595 476" fill="none" stroke="#1E242B" stroke-width="1.9" stroke-linecap="round"/>
+      <rect class="fill-layer" x="202" y="294" width="296" height="182" fill="url(#parchmentGrad)" stroke="#1E242B" stroke-width="1.9" stroke-linejoin="round"/>
+      <rect class="fill-layer" x="224" y="316" width="252" height="92" rx="6" fill="url(#skyWashGrad)" stroke="#1E242B" stroke-width="1.6"/>
+      <path class="fill-layer" d="M184 294 L208 238 H492 L516 294 Z" fill="url(#terracottaGrad)" stroke="#1E242B" stroke-width="1.9" stroke-linejoin="round"/>
+      <path class="draw-line" d="M254 238 L244 294 M318 238 L314 294 M382 238 L386 294 M446 238 L456 294" fill="none" stroke="#FBF6EC" stroke-width="2.2" opacity="0.72"/>
+      <rect class="fill-layer" x="188" y="408" width="324" height="16" rx="4" fill="url(#warmWoodGrad)" stroke="#1E242B" stroke-width="1.7"/>
+      <g class="fill-layer">
+        <rect x="256" y="366" width="44" height="42" rx="5" fill="#EFE6D5" stroke="#1E242B" stroke-width="1.5"/>
+        <ellipse cx="278" cy="366" rx="22" ry="5" fill="url(#goldMetalGrad)" stroke="#1E242B" stroke-width="1.3"/>
+      </g>
+      <g class="lantern-sway" style="transform-origin:426px 322px;">
+        <line x1="426" y1="316" x2="426" y2="338" stroke="#1E242B" stroke-width="1.5"/>
+        <rect x="394" y="338" width="64" height="32" rx="5" fill="#FBF6EC" stroke="#1E242B" stroke-width="1.5"/>
+        <text x="426" y="360" text-anchor="middle" fill="#C85A42" font-family="Inter, sans-serif" font-size="14" font-weight="800">OPEN</text>
+      </g>
     """
 
     return f"""<svg class="vignette-svg" viewBox="0 0 700 620">{defs}<g>{sky}{ripple}{body}</g></svg>"""
