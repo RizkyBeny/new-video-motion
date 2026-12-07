@@ -1,0 +1,31 @@
+{
+  "template_id": "bisnis-bedah-v1",
+  "display_name": "Bisnis Bedah Editorial Comic (Konglo Style)",
+  "supported_aspects": ["9:16", "16:9"],
+  "default_aspect": "9:16",
+  "palette": {
+    "bg_cream": "#F6F3EC",
+    "bg_card": "#FFFFFF",
+    "ink": "#161A22",
+    "ink_muted": "#4B5563",
+    "accent_red": "#D92D20",
+    "accent_green": "#15803D",
+    "accent_gold": "#C59B38",
+    "accent_teal": "#5B9A94"
+  },
+  "typography": {
+    "headline_font": "Plus Jakarta Sans",
+    "number_font": "Space Grotesk",
+    "headline_weight": 800
+  },
+  "voice": {
+    "provider": "gemini",
+    "voice_name": "Fenrir",
+    "fallback_voice": "Puck",
+    "director_cue": "Speak as a sharp, relatable, conversational Indonesian business and finance storyteller. Confident, clear pacing with natural emphasis on numbers, costs, and punchlines."
+  },
+  "audio": {
+    "bgm_volume": 0.12,
+    "loudnorm_lufs": -14
+  }
+}

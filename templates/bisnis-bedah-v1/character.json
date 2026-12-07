@@ -1,0 +1,22 @@
+{
+  "name": "Mas Raka",
+  "role": "Indonesian Business & Finance Analyst Host",
+  "age": 27,
+  "visual_identity": {
+    "style": "2D Indonesian editorial comic illustration, clean black ink outlines, flat cel-shading with soft warm highlights",
+    "hair": "neat short black hair, slightly tousled at the front",
+    "face": "friendly expressive eyebrows, thin round dark-rimmed glasses, warm light-tan Indonesian skin tone",
+    "outfit": "olive-sage casual overshirt jacket worn open over a warm cream t-shirt, dark charcoal-navy chino pants",
+    "signature_props": ["slim dark tablet or notebook", "calculator", "house/money props when explaining"]
+  },
+  "flow_prompt_prefix": "2D Indonesian editorial comic illustration with clean black ink outlines and flat cel-shading, warm cream-paper background (#F6F3EC). Featuring Mas Raka, a 27-year-old Indonesian man with neat tousled black hair, thin round dark-rimmed glasses, wearing an olive-sage overshirt open over a cream t-shirt and dark navy chinos.",
+  "negative_prompt": "3D render, photorealistic, anime, chibi, neon cyberpunk, cluttered background, watermark, blurry lines",
+  "poses": {
+    "pointing_chart": "Mas Raka pointing confidently toward a financial chart or property sketch, slight knowing smile",
+    "thinking_calc": "Mas Raka holding a calculator or chin in thought, eyebrows raised while crunching numbers",
+    "shocked_cost": "Mas Raka looking surprised at a stack of bills and tax receipts",
+    "explaining_house": "Mas Raka gesturing toward a 10-door Indonesian rumah petak kontrakan with teal walls",
+    "closing_choice": "Mas Raka weighing two options with both hands (property vs bank deposit), engaging camera look"
+  },
+  "master_ref_path": "templates/bisnis-bedah-v1/character_ref.png"
+}

@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@700&display=swap');
+
+:root {
+  --bg-cream: #F6F3EC;
+  --ink: #161A22;
+  --ink-muted: #4B5563;
+  --red: #D92D20;
+  --green: #15803D;
+  --gold: #C59B38;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: var(--bg-cream);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+#stage {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 42%, #FFFFFF 0%, #F6F3EC 60%, #EAE4D7 100%);
+}
+
+#grid-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.35;
+  background-image:
+    linear-gradient(to right, rgba(22,26,34,0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22,26,34,0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.beat {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 5;
+}
+
+
+.beat-grid {
+  position: absolute;
+  inset: 145px 68px 160px 68px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+}
+.copy-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.headline { font-size: 62px; }
+.art-frame { height: 820px; width: 100%; }
+.metric-card { align-self: center; }
+
+
+.pill-tag {
+  display: inline-block;
+  padding: 9px 22px;
+  border-radius: 999px;
+  border: 2px solid var(--ink);
+  background: #FFFFFF;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.headline {
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  margin-bottom: 22px;
+}
+
+.hl {
+  position: relative;
+  display: inline-block;
+  padding: 0 4px;
+}
+.hl-red { color: var(--red); }
+.hl-green { color: var(--green); }
+.hl-gold { color: var(--gold); }
+
+.brush-svg {
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  bottom: -6px;
+  width: calc(100% + 8px);
+  height: 16px;
+  overflow: visible;
+}
+
+.metric-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 26px;
+  border-radius: 16px;
+  border: 2.5px solid var(--ink);
+  background: #FFFFFF;
+  box-shadow: 5px 5px 0 var(--ink);
+  margin-bottom: 20px;
+}
+
+.metric-label {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.metric-value {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--red);
+}
+.metric-value.green { color: var(--green); }
+.metric-value.gold { color: var(--gold); }
+
+.kinetic-sub {
+  font-size: 29px;
+  font-weight: 600;
+  line-height: 1.44;
+  color: var(--ink-muted);
+  max-width: 860px;
+}
+
+.kw {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.art-frame {
+  position: relative;
+  border-radius: 26px;
+  border: 3px solid var(--ink);
+  background: #FFFFFF;
+  box-shadow: 10px 10px 0 var(--ink);
+  overflow: hidden;
+}
+
+.art-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform-origin: 50% 45%;
+}
+
+.full-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+#progress-track {
+  position: absolute;
+  left: 68px;
+  right: 68px;
+  bottom: 72px;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(22,26,34,0.12);
+  overflow: hidden;
+  z-index: 20;
+}
+
+#progress-fill {
+  width: 0%;
+  height: 100%;
+  background: var(--red);
+}
+
+#watermark {
+  position: absolute;
+  bottom: 94px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: rgba(22,26,34,0.48);
+  z-index: 20;
+}
