@@ -1,0 +1,43 @@
+{
+  "template_id": "zelva-cartoon-v1",
+  "display_name": "Zelva-Style European 2D Cartoon Shorts",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "palette": {
+    "bg_dark": "#070B14",
+    "ultramarine": "#1E3A8A",
+    "salmon_pink": "#E88D72",
+    "mustard_ochre": "#D49B35",
+    "caption_yellow": "#FACC15",
+    "caption_stroke": "#111827",
+    "date_bg": "rgba(15, 23, 42, 0.88)",
+    "date_border": "#D49B35",
+    "date_text": "#F8FAFC"
+  },
+  "pacing_rules": {
+    "shot_min_sec": 0.5,
+    "shot_max_sec": 3.2,
+    "first_5s_min_shots": 5,
+    "last_shot_longest": true,
+    "vo_sync_tolerance_sec": 0.05,
+    "batch_image_size": 8,
+    "target_clip_count": 10,
+    "video_model_default": "Omni 1.2 Flash",
+    "video_resolution_default": "360p",
+    "supersample_scale": 2,
+    "chapter_fade_sec": 0.15
+  },
+  "captions": {
+    "words_per_chunk": 3,
+    "top_percent": 74,
+    "font_family": "Plus Jakarta Sans"
+  },
+  "voice": {
+    "supported_languages": ["id", "en"],
+    "internal_tts_default": "Charon",
+    "external_supported": ["narration.mp3", "vo.wav"],
+    "director_cue": "Deep, calm, gripping true-story narrator. Start right in the middle of the action, clear diction with dramatic pauses before twists."
+  }
+}

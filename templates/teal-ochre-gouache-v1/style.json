@@ -1,0 +1,38 @@
+{
+  "template_id": "teal-ochre-gouache-v1",
+  "display_name": "Teal-Ochre Faceless Gouache Storytelling",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "palette": {
+    "bg_dark": "#072630",
+    "petrol_teal": "#0A586B",
+    "toska_light": "#1B7D8F",
+    "warm_neutral": "#F3EFE6",
+    "honey_ochre": "#D9932B",
+    "golden_amber": "#F2B441",
+    "caption_yellow": "#FACC15",
+    "caption_stroke": "#072630"
+  },
+  "color_ratio": {
+    "teal_green_pct": 70,
+    "warm_neutral_pct": 20,
+    "golden_amber_pct": 10
+  },
+  "pacing_rules": {
+    "shot_min_sec": 1.5,
+    "shot_max_sec": 4.5,
+    "vo_sync_tolerance_sec": 0.05,
+    "batch_image_size": 8,
+    "video_model_default": "Omni 1.2 Flash",
+    "video_resolution_default": "360p",
+    "supersample_scale": 2,
+    "chapter_fade_sec": 0.15
+  },
+  "voice": {
+    "supported_languages": ["id", "en"],
+    "internal_tts_default": "Charon",
+    "director_cue": "Warm, calm, reflective, and hopeful Indonesian narrator. Gentle pacing with natural pauses between scenes."
+  }
+}
