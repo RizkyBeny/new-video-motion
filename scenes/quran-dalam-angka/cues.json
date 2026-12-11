@@ -1,0 +1,142 @@
+[
+  {
+    "time_sec": 0.05,
+    "kind": "whoosh",
+    "gain": 0.5
+  },
+  {
+    "time_sec": 6.3,
+    "kind": "chime",
+    "gain": 0.85
+  },
+  {
+    "time_sec": 0.7,
+    "kind": "shimmer",
+    "gain": 0.8
+  },
+  {
+    "time_sec": 2.6,
+    "kind": "shimmer",
+    "gain": 0.55
+  },
+  {
+    "time_sec": 7.15,
+    "kind": "whoosh",
+    "gain": 0.5
+  },
+  {
+    "time_sec": 9.1,
+    "kind": "chime",
+    "gain": 0.85
+  },
+  {
+    "time_sec": 9.1,
+    "kind": "rise",
+    "gain": 0.8
+  },
+  {
+    "time_sec": 11.1,
+    "kind": "whoosh",
+    "gain": 0.5
+  },
+  {
+    "time_sec": 13.9,
+    "kind": "tick1",
+    "gain": 0.8
+  },
+  {
+    "time_sec": 14.85,
+    "kind": "sparkle",
+    "gain": 0.45
+  },
+  {
+    "time_sec": 16.02,
+    "kind": "tick2",
+    "gain": 0.8
+  },
+  {
+    "time_sec": 16.95,
+    "kind": "sparkle",
+    "gain": 0.45
+  },
+  {
+    "time_sec": 18.2,
+    "kind": "tick3",
+    "gain": 0.8
+  },
+  {
+    "time_sec": 19.25,
+    "kind": "sparkle",
+    "gain": 0.45
+  },
+  {
+    "time_sec": 19.35,
+    "kind": "bloom",
+    "gain": 0.7
+  },
+  {
+    "time_sec": 20.6,
+    "kind": "whoosh",
+    "gain": 0.5
+  },
+  {
+    "time_sec": 23.55,
+    "kind": "chime",
+    "gain": 0.85
+  },
+  {
+    "time_sec": 23.45,
+    "kind": "bloom",
+    "gain": 0.95
+  },
+  {
+    "time_sec": 24.5,
+    "kind": "whoosh",
+    "gain": 0.5
+  },
+  {
+    "time_sec": 27.3,
+    "kind": "chime",
+    "gain": 0.85
+  },
+  {
+    "time_sec": 25.45,
+    "kind": "rain",
+    "gain": 0.7
+  },
+  {
+    "time_sec": 27.45,
+    "kind": "sparkle",
+    "gain": 0.8
+  },
+  {
+    "time_sec": 28.6,
+    "kind": "whoosh",
+    "gain": 0.5
+  },
+  {
+    "time_sec": 30.5,
+    "kind": "chime",
+    "gain": 0.85
+  },
+  {
+    "time_sec": 29.5,
+    "kind": "sparkle",
+    "gain": 0.75
+  },
+  {
+    "time_sec": 31.5,
+    "kind": "bloom",
+    "gain": 0.9
+  },
+  {
+    "time_sec": 31.65,
+    "kind": "sparkle",
+    "gain": 0.7
+  },
+  {
+    "time_sec": 35.55,
+    "kind": "bell",
+    "gain": 1.0
+  }
+]

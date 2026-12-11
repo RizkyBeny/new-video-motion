@@ -1,0 +1,110 @@
+{
+  "code_name": "quran-by-numbers-v1",
+  "display_name": "Quran by Numbers — Nocturnal to Dawn Vector Motion",
+  "description": "Night-to-dawn vector explainer: navy starfield, gold crescent, one symbolic object per beat (vessel, timeline, witness rows, bare tree, cloud, pearl sun), closing on an octagonal brand seal. Arabic verse reveals word by word above an Indonesian translation.",
+  "source_engine": "modules/quran_by_numbers_engine",
+  "reference_episode": "quran-dalam-angka",
+  "canvas": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_sec": 40.0
+  },
+  "palette": {
+    "night_base": "#050A17",
+    "night_mid": "#0B1226",
+    "night_high": "#1B2338",
+    "dawn_low": "#F2B26B",
+    "dawn_mid": "#B07A6A",
+    "gold": "#C9AC70",
+    "gold_bright": "#E9CE93",
+    "gold_pale": "#FFF2D4",
+    "ink": "#F4F1E8",
+    "ink_soft": "#D9DEE8",
+    "muted": "#8E97A8",
+    "slate_blue": "#5B6C8E",
+    "surface": "rgba(8,12,24,.58)",
+    "sun_core": "#FFFBEC",
+    "sun_edge": "#F8DCA8"
+  },
+  "typography": {
+    "arabic_display": "Amiri",
+    "arabic_weights": [400, 700],
+    "latin_body": "Poppins",
+    "latin_weights": [400, 500, 600, 700],
+    "verse_size_range_px": [44, 66],
+    "translation_px": 25,
+    "source_px": 16
+  },
+  "motion": {
+    "primary_ease": "power2.out",
+    "text_ease": "power3.out",
+    "pop_ease": "back.out(1.7)",
+    "word_stagger_sec": 0.16,
+    "highlight_draw_sec": 0.42,
+    "beat_crossfade_sec": 0.6,
+    "camera_drift": "crescent drifts 16px down across the full runtime; starfield dims 1.0 -> 0.25 -> 0"
+  },
+  "beat_grammar": [
+    {
+      "scene": "vessel",
+      "intent": "Hook. Empty glass jar on a rock, promise sparkles pour in and the liquid rises.",
+      "fields": ["verse_ar", "translation", "source", "highlight", "highlight_at"]
+    },
+    {
+      "scene": "bars",
+      "intent": "Comparison. Horizontal dashed timeline: glowing orb 'what is coming' vs blue dot 'what passed'.",
+      "fields": ["verse_ar", "translation", "source", "highlight", "highlight_at"]
+    },
+    {
+      "scene": "witnesses",
+      "intent": "Proof in threes. Three dim Quran rows, then badges, then problem -> solution mappings over three line icons.",
+      "fields": ["rows[3].problem/solution/mapping_*", "conclusion_ar", "conclusion_id", "conclusion_at"]
+    },
+    {
+      "scene": "tree",
+      "intent": "Loss and replacement. Bare black tree grows in front of the sun on a dawn gradient.",
+      "fields": ["verse_ar", "translation", "source", "highlight", "highlight_at"]
+    },
+    {
+      "scene": "cloud",
+      "intent": "Hidden good. Single soft cloud passes left of the sun with fine rain.",
+      "fields": ["verse_ar", "translation", "source", "highlight", "highlight_at"]
+    },
+    {
+      "scene": "orbs",
+      "intent": "Payoff. 64 pearls fill the sun disc, dimmed counter, heart + CTA line.",
+      "fields": ["verse_ar", "translation", "source", "highlight", "highlight_at", "cta_ar", "cta_id", "cta_at"]
+    }
+  ],
+  "art_params": {
+    "rays": { "count": 12, "core_opacity": [0.30, 0.38, 0.46], "shell_opacity": 0.14, "blur_px": 5 },
+    "stars": { "count": 90, "twinkle_period_sec": [2.4, 5.0] },
+    "jar": { "sparkles": 26, "drop_start_y": [690, 840], "liquid_fill_sec": 6.3 },
+    "tree": { "recursion_depth": 6, "children": 2, "mid_branch": true, "trunk_width": 16, "angle_spread_rad": 0.46 },
+    "cloud": { "scale": 0.74, "offset": [356, 1126], "rain_streaks": 16 },
+    "orbs": { "count": 64, "packing": "golden-angle spiral", "radius_px": 126, "pearl_radius_px": [12.4, 15.0] }
+  },
+  "audio": {
+    "sample_rate": 48000,
+    "music_rms_target": 0.056,
+    "music_peak_ceiling": 0.40,
+    "vo_peak": 0.94,
+    "loudness_lufs": -14,
+    "true_peak_db": -1.5,
+    "reverb": { "decay_sec": 1.6, "mix": 0.2 },
+    "cue_kinds": ["whoosh", "chime", "shimmer", "rise", "sparkle", "tick1", "tick2", "tick3", "rain"]
+  },
+  "visual_rules": [
+    "Never draw a solid chart: beat 2 is a horizontal timeline with a glow orb and a muted blue dot on a dashed track",
+    "The tree is a bare silhouette in #070A12 — no leaves, blossoms, or rim light",
+    "Exactly one cloud; it must not cover the sun disc",
+    "Pearls pack inside the sun disc as a golden-angle spiral, leaving no visible hole at full count",
+    "Highlight boxes are SVG rects with pathLength=100 dash draw; blue boxes stay static and are pre-drawn",
+    "Arabic is right-aligned hero copy in Amiri; Indonesian translation sits below in Poppins 25px",
+    "Every beat keeps a visible eyebrow label under the brand pill: SECTION · Arabic",
+    "The outro fades the sun out completely before the octagonal seal appears",
+    "Bottom 400px stays near-black hills — keep all text and objects above it"
+  ]
+}

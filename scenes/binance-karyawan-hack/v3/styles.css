@@ -1,0 +1,60 @@
+:root{
+  --paper:#EFEAE0;
+  --ink:#0E0E0F;
+  --white:#F6F3EA;
+  --red:#D2382A;
+  --gold:#E3BE55;
+  --steel:#C3DAE3;
+  --sand:#E2DBCF;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink);
+  font-family:'Inter',sans-serif;color:var(--white);-webkit-font-smoothing:antialiased}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+
+.scene{position:absolute;inset:0;visibility:hidden;opacity:0;overflow:hidden}
+
+/* top accent strip */
+.strip{position:absolute;left:0;top:0;width:100%;height:108px;z-index:20;
+  display:flex;align-items:center;padding:0 54px;color:#12131A;
+  font-size:23px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.strip .pg{margin-left:auto;letter-spacing:.1em;opacity:.72}
+.strip .mk{width:12px;height:12px;background:var(--red);display:inline-block;margin-right:14px}
+
+/* poster */
+.poster-wrap{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+.poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 34%;
+  filter:brightness(1.62) contrast(.93) saturate(.68) sepia(.09)}
+.poster-scrim{position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(10,10,12,.60) 0%,rgba(10,10,12,.28) 20%,rgba(10,10,12,.04) 38%,rgba(10,10,12,.04) 62%,rgba(10,10,12,.34) 82%,rgba(10,10,12,.9) 94%,#0E0E0F 100%)}
+.poster-grain{position:absolute;inset:0;opacity:.13;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+
+/* copy */
+.copy{position:absolute;left:54px;top:196px;width:960px;z-index:12}
+.kicker{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:800;letter-spacing:.2em;
+  text-transform:uppercase;color:rgba(246,243,234,.72);margin-bottom:26px}
+.kicker .bar{width:56px;height:4px;background:var(--red);display:block}
+.h{font-family:'Anton',sans-serif;font-size:112px;line-height:.98;text-transform:uppercase;
+  letter-spacing:-.005em;color:var(--white);text-wrap:balance}
+.h em{font-style:normal;color:var(--red)}
+.h .u{box-shadow:inset 0 -.14em 0 var(--gold)}
+.sub{margin-top:30px;font-size:38px;line-height:1.36;font-weight:500;color:rgba(246,243,234,.84);max-width:880px}
+.body{position:absolute;left:54px;top:1128px;width:900px;z-index:12;font-size:35px;line-height:1.5;
+  font-weight:400;color:rgba(250,248,242,.92);text-shadow:0 2px 18px rgba(0,0,0,.75)}
+.body:before{content:"";position:absolute;left:-54px;top:-34px;width:1080px;height:calc(100% + 70px);
+  background:linear-gradient(180deg,rgba(8,9,12,0) 0%,rgba(8,9,12,.55) 22%,rgba(8,9,12,.72) 100%);z-index:-1}
+.body b{color:var(--white);font-weight:700}
+.body .num{font-family:'Anton',sans-serif;font-size:60px;color:var(--gold);line-height:1}
+
+/* black lower third */
+.lower{position:absolute;left:0;bottom:0;width:100%;height:360px;background:#0C0C0E;z-index:15;
+  border-top:2px solid rgba(246,243,234,.14);padding:44px 54px 0 54px}
+.lower .lrow{display:flex;align-items:baseline;gap:18px}
+.lower .lt{font-family:'Anton',sans-serif;font-size:52px;text-transform:uppercase;letter-spacing:.01em;color:var(--white)}
+.lower .ls{margin-left:auto;font-size:22px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:rgba(246,243,234,.5)}
+.lower .lsub{margin-top:16px;font-size:27px;line-height:1.4;color:rgba(246,243,234,.62);font-weight:500;max-width:900px}
+.lower .redline{position:absolute;left:54px;top:0;width:120px;height:6px;background:var(--red)}
+.tagbox{position:absolute;right:54px;bottom:118px;z-index:16;border:3px solid var(--red);color:var(--red);
+  background:rgba(210,56,42,.10);font-family:'Anton',sans-serif;font-size:40px;letter-spacing:.04em;
+  text-transform:uppercase;padding:14px 22px;transform:rotate(-3deg)}

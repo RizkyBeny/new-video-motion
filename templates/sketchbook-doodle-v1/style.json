@@ -1,0 +1,25 @@
+{
+  "template_id": "sketchbook-doodle-v1",
+  "display_name": "Paper-White Hand-Drawn Doodle & Calligraphy Explainer",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "palette": {
+    "paper_bg": "#F8FAFC",
+    "ink": "#1E293B",
+    "muted_ink": "#64748B",
+    "card_bg": "#FFFFFF",
+    "accents": {
+      "blue": "#93C5FD",
+      "amber": "#FCD34D",
+      "lavender": "#C4B5FD",
+      "mint": "#A7F3D0"
+    }
+  },
+  "audio": {
+    "sample_rate": 24000,
+    "sfx_gain": 0.45,
+    "vo_duck_db": -2.0
+  }
+}

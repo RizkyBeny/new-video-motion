@@ -43,6 +43,8 @@ const ff = spawn(
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
 await page.goto(`file://${path.resolve(sceneHtml)}`, { waitUntil: 'networkidle' });
+await page.evaluate(() => document.fonts.ready);
+await page.waitForTimeout(120);
 
 for (let i = 0; i < totalFrames; i++) {
   const t = i / fps;

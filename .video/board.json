@@ -1,0 +1,12 @@
+{
+  "title": "Quran Dalam Angka — Janji Allah (Ad-Dhuha & Al-Anfal)",
+  "goal": "Recreate the 40s Quran By Numbers nocturnal-to-dawn motion graphic in Indonesian (1080x1920 HD)",
+  "updated": "2026-12-11T07:51:30+07:00",
+  "tasks": [
+    {"id": "V1", "title": "Concept & creative direction", "role": "creative-director", "status": "done", "progress": 100, "files": [".video/creative-brief.md"], "note": "4-beat nocturnal-to-dawn arc defined"},
+    {"id": "V2", "title": "Indonesian script & pacing", "role": "scriptwriter", "status": "done", "progress": 100, "files": [".video/script.md"], "note": "98 words, 7 segments / 40.0s"},
+    {"id": "V3", "title": "Storyboard & motion spec", "role": "motion-designer", "status": "done", "progress": 100, "files": [".video/storyboard.md"], "note": "1080x1920 safe zones & GSAP choreography"},
+    {"id": "V4", "title": "Build scene & audio mix", "role": "video-engineer", "status": "doing", "progress": 10, "files": ["scenes/quran-dalam-angka/index.html", "assets/projects/quran-dalam-angka/vo_sfx_mixed.wav"], "note": "Generating Charon VO, SFX mix, HTML/CSS/GSAP scene & contact sheet"},
+    {"id": "V5", "title": "Frame & sync QA review", "role": "video-qa", "status": "todo", "progress": 0, "files": [".video/qa-report.md"], "note": ""}
+  ]
+}

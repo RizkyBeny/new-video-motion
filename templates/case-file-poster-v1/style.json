@@ -1,0 +1,72 @@
+{
+  "code_name": "case-file-poster-v1",
+  "display_name": "Case-File Poster Explainer",
+  "description": "Dark full-bleed poster per beat, condensed white uppercase headline, thin colour strip on top, solid black lower third with a small-caps case label. Built for true-crime / incident breakdowns in 9:16.",
+  "canvas": { "aspect_ratio": "9:16", "width": 1080, "height": 1920, "fps": 30, "beat_length_sec": [2.5, 8.0] },
+  "measured_from_reference": {
+    "source": "SnapReels.Net_AQOVg7PYDs… (107.4s, 720x1280)",
+    "segments_detected": 23,
+    "cut_detection": "frame diff at 10fps, threshold 6.5/255",
+    "layout_px_at_720x1280": {
+      "top_strip_h": 72,
+      "poster_region": [0, 72, 720, 950],
+      "black_lower_third": [0, 1040, 720, 1280],
+      "caption_band": [985, 1042],
+      "headline_band": [148, 215],
+      "subhead_band": [268, 295],
+      "body_band": [732, 905]
+    },
+    "layout_px_at_1080x1920": {
+      "top_strip_h": 108,
+      "poster_to": 1500,
+      "black_lower_third": [0, 1560, 1080, 1920],
+      "headline_top": 196,
+      "headline_size": 112,
+      "subhead_size": 38,
+      "body_top": 1128,
+      "body_size": 35
+    },
+    "measured_colors": {
+      "lower_third": "#0C0C0E",
+      "strip_samples": ["#C3DAE3", "#E2DBCF", "#EFEAE0", "#81939E"],
+      "accent_red": "#D2382A",
+      "accent_gold": "#E3BE55"
+    }
+  },
+  "palette": {
+    "ink": "#0E0E0F",
+    "white": "#F6F3EA",
+    "red": "#D2382A",
+    "gold": "#E3BE55",
+    "steel": "#C3DAE3",
+    "sand": "#E2DBCF"
+  },
+  "typography": {
+    "display": "Anton",
+    "body": "Inter",
+    "headline_px": 112,
+    "subhead_px": 38,
+    "body_px": 35,
+    "lower_title_px": 52,
+    "lower_meta_px": 22,
+    "tracking": { "headline": "-0.005em", "kicker": "0.2em", "lower_meta": "0.16em" }
+  },
+  "motion": {
+    "cut_fade_sec": 0.22,
+    "strip_drop_sec": 0.34,
+    "headline_rise_px": 46,
+    "headline_rise_sec": 0.5,
+    "poster_push": "scale 1.02 -> 1.10, y 0 -> -14 across the beat",
+    "lower_third_rise_px": 90,
+    "eases": { "headline": "power3.out", "sub": "power2.out", "strip": "power2.out" }
+  },
+  "visual_rules": [
+    "One full-bleed poster image per beat; it is the subject, not a background texture",
+    "Top strip is a flat colour card with the case label left and page counter right",
+    "Lower third is solid near-black, 360px tall, with a red rule and small-caps meta",
+    "Headline is always condensed uppercase, one accent word in red",
+    "Text lives in the top 40% and the lower third only; never over the poster's focal point",
+    "Slow push-in on the poster replaces camera moves; no transitions other than a 0.22s cut",
+    "Poster treatment: desaturate, deepen blacks, add grain and a bottom scrim so type stays legible"
+  ]
+}

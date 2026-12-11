@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=1080, initial-scale=1.0"/>
+<title>Quran Dalam Angka — Janji yang Belum Terlihat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap"/>
+<link rel="stylesheet" href="styles.css"/>
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+</head>
+<body>
+<main id="stage" data-fps="30" data-duration="39.8">
+  
+    <svg id="world" viewBox="0 0 1080 1920" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop id="sky0" offset="0%" stop-color="#050A17"/>
+          <stop id="sky1" offset="40%" stop-color="#0B1226"/>
+          <stop id="sky2" offset="58%" stop-color="#151C2F"/>
+          <stop id="sky3" offset="68%" stop-color="#121828"/>
+          <stop id="sky4" offset="74%" stop-color="#161C2C"/>
+          <stop id="sky5" offset="100%" stop-color="#101626"/>
+        </linearGradient>
+        <radialGradient id="moonHalo" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#FFF2D4" stop-opacity="0.30"/>
+          <stop offset="38%" stop-color="#E9CE93" stop-opacity="0.12"/>
+          <stop offset="100%" stop-color="#C9AC70" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="sunHalo" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#FFF2D4" stop-opacity="0.58"/>
+          <stop offset="34%" stop-color="#F2C27A" stop-opacity="0.24"/>
+          <stop offset="70%" stop-color="#E8A268" stop-opacity="0.08"/>
+          <stop offset="100%" stop-color="#E8A268" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="sunDisc" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#FFFBEC"/>
+          <stop offset="62%" stop-color="#FDEEC8"/>
+          <stop offset="100%" stop-color="#F8DCA8"/>
+        </radialGradient>
+        <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#FFF2D4" stop-opacity="0.86"/>
+          <stop offset="36%" stop-color="#E9CE93" stop-opacity="0.32"/>
+          <stop offset="100%" stop-color="#C9AC70" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="rayGrad" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1320">
+          <stop offset="0%" stop-color="#FFF6DE" stop-opacity="0.42"/>
+          <stop offset="26%" stop-color="#FFF2D4" stop-opacity="0.26"/>
+          <stop offset="62%" stop-color="#F6D49A" stop-opacity="0.11"/>
+          <stop offset="100%" stop-color="#F2B87E" stop-opacity="0"/>
+        </radialGradient>
+        <mask id="moonMask">
+          <rect x="-80" y="-80" width="160" height="160" fill="#fff"/>
+          <circle cx="24" cy="-18" r="54" fill="#000"/>
+        </mask>
+        <filter id="grainFilter">
+          <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="7"/>
+          <feColorMatrix type="saturate" values="0"/>
+        </filter>
+      </defs>
+      <rect width="1080" height="1920" fill="url(#skyGrad)"/>
+      <g id="starfield"></g>
+      <g id="moon-holder" transform="translate(934,252)">
+        <circle r="180" fill="url(#moonHalo)"/>
+        <g id="moon-float">
+          <circle r="58" fill="#FFF2D4" mask="url(#moonMask)"/>
+        </g>
+      </g>
+      <g id="dawn-system" opacity="0">
+        <g id="sun-mover" transform="translate(540,1520)">
+          <circle r="360" fill="url(#sunHalo)"/>
+          <g id="god-rays"></g>
+          <circle id="sun-disc" r="92" fill="url(#sunDisc)"/>
+        </g>
+      </g>
+      <path id="mtn-far" d="M-40 1470 C60 1430 140 1410 230 1445 C310 1476 370 1430 450 1425 C540 1420 600 1460 680 1465 C760 1470 820 1425 910 1415 C1000 1405 1060 1440 1120 1450 L1120 1920 L-40 1920 Z" fill="#0B1020"/>
+      <path id="mtn-mid" d="M-40 1518 C60 1478 170 1462 270 1492 C370 1522 450 1476 540 1482 C640 1488 720 1530 820 1532 C920 1534 1000 1486 1120 1510 L1120 1920 L-40 1920 Z" fill="#080C16"/>
+      <path id="mtn-near" d="M-40 1572 C80 1528 190 1508 300 1540 C410 1572 500 1520 600 1528 C700 1536 790 1584 890 1582 C990 1580 1060 1532 1120 1550 L1120 1920 L-40 1920 Z" fill="#05070F"/>
+      <path id="mtn-rim" d="M-40 1572 C80 1528 190 1508 300 1540 C410 1572 500 1520 600 1528 C700 1536 790 1584 890 1582 C990 1580 1060 1532 1120 1550" fill="none" stroke="#E9CE93" stroke-width="1.6" stroke-opacity="0.05"/>
+      <rect id="grain" width="1080" height="1920" filter="url(#grainFilter)" opacity="0.045"/>
+    </svg>
+  <header class="header" id="header">
+    <div class="brand" id="brand">
+      <svg class="brand-seal" viewBox="-40 -40 80 80" aria-hidden="true">
+        <path d="M0 -34 L24 -24 L34 0 L24 24 L0 34 L-24 24 L-34 0 L-24 -24 Z" fill="none" stroke="#E9CE93" stroke-width="1.6"/>
+        <text x="0" y="9" text-anchor="middle" fill="#FFF2D4" font-family="Amiri,serif" font-size="28" font-weight="700">ق</text>
+      </svg>
+      <div class="brand-copy">
+        <div class="brand-id">QURAN DALAM ANGKA</div>
+        <div class="brand-ar" dir="rtl" lang="ar">القرآن بالأرقام</div>
+      </div>
+    </div>
+    <div class="sub-wrap"><div class="sub" id="sub-1">JANJI UNTUKMU<span class="dot">·</span><span class="ar" dir="rtl" lang="ar">وعدك</span></div><div class="sub" id="sub-2">APA YANG MENANTI<span class="dot">·</span><span class="ar" dir="rtl" lang="ar">ما هو آت</span></div><div class="sub" id="sub-3">DIA SUDAH MELAKUKANNYA<span class="dot">·</span><span class="ar" dir="rtl" lang="ar">فعلها من قبل</span></div><div class="sub" id="sub-4">GANTI YANG LEBIH BAIK<span class="dot">·</span><span class="ar" dir="rtl" lang="ar">العوض</span></div><div class="sub" id="sub-5">KEBAIKAN TERSEMBUNYI<span class="dot">·</span><span class="ar" dir="rtl" lang="ar">خير خفي</span></div><div class="sub" id="sub-6">KUNCI<span class="dot">·</span><span class="ar" dir="rtl" lang="ar">المفتاح</span></div></div>
+  </header>
+  <div id="beats">
+    <section id="beat-1" class="beat beat-vessel">
+      
+      <svg class="object-svg" viewBox="0 0 1080 1920">
+        <defs>
+          <radialGradient id="jarHalo" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#FFF2D4" stop-opacity="0.34"/>
+            <stop offset="38%" stop-color="#E9CE93" stop-opacity="0.13"/>
+            <stop offset="100%" stop-color="#C9AC70" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="jarLiquid" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FBE6B4" stop-opacity="0.92"/>
+            <stop offset="34%" stop-color="#EDD096" stop-opacity="0.80"/>
+            <stop offset="100%" stop-color="#B98A3C" stop-opacity="0.62"/>
+          </linearGradient>
+          <linearGradient id="jarGlass" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#FFF2D4" stop-opacity="0.10"/>
+            <stop offset="40%" stop-color="#0B1226" stop-opacity="0.05"/>
+            <stop offset="100%" stop-color="#FFF2D4" stop-opacity="0.06"/>
+          </linearGradient>
+          <clipPath id="jarClip"><path d="M487 1104 L593 1104 L593 1150 C593 1180 666 1192 672 1262 C678 1330 640 1384 540 1384 C440 1384 402 1330 408 1262 C414 1192 487 1180 487 1150 Z"/></clipPath>
+        </defs>
+        <circle id="jar-halo" cx="540" cy="1250" r="340" fill="url(#jarHalo)" opacity="0"/>
+        <ellipse id="jar-mist" cx="540" cy="1384" rx="185" ry="17" fill="#E9CE93" opacity="0"/>
+        <g id="jar-droplets"></g>
+        <g id="jar-group">
+          <path d="M487 1104 L593 1104 L593 1150 C593 1180 666 1192 672 1262 C678 1330 640 1384 540 1384 C440 1384 402 1330 408 1262 C414 1192 487 1180 487 1150 Z" fill="url(#jarGlass)"/>
+          <g clip-path="url(#jarClip)">
+            <g id="liquid-inner" transform="translate(0, 210)">
+              <rect x="380" y="1234" width="320" height="220" fill="url(#jarLiquid)"/>
+              <path id="liquid-wave" d="M380 1234 Q460 1222 540 1234 T700 1234 L700 1262 L380 1262 Z"
+                    fill="#FBE6B4" opacity="0.88"/>
+            </g>
+          </g>
+          <path id="jar-outline" d="M487 1104 L593 1104 M487 1150 C487 1180 414 1192 408 1262 C402 1330 440 1384 540 1384 C640 1384 678 1330 672 1262 C666 1192 593 1180 593 1150"
+                fill="none" stroke="#E9CE93" stroke-width="3.4" stroke-opacity="0.96"
+                stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M480 1104 L600 1104" fill="none" stroke="#E9CE93" stroke-width="3.4"
+                stroke-opacity="0.96" stroke-linecap="round"/>
+          <rect x="482" y="1084" width="116" height="16" rx="7" fill="#C9AC70"/>
+          <rect x="496" y="1078" width="88" height="7" rx="3.5" fill="#E9CE93" opacity="0.75"/>
+          <path d="M438 1246 C424 1300, 438 1352, 486 1378" fill="none" stroke="#FFFFFF"
+                stroke-width="4" stroke-opacity="0.17" stroke-linecap="round"/>
+          <path d="M646 1252 C654 1298, 644 1344, 610 1366" fill="none" stroke="#FFF2D4"
+                stroke-width="2.4" stroke-opacity="0.10" stroke-linecap="round"/>
+        </g>
+      </svg>
+      
+        <div class="verse-block" id="text-b1">
+          <div class="ar-hero" dir="rtl" lang="ar" style="font-size:62px"><span class="ar-word">وَلَسَوْفَ</span> <span class="ar-word">يُعْطِيكَ</span> <span class="ar-word">رَبُّكَ</span> <span class="ar-box" id="box-b1"><span class="ar-word-text">فَتَرْضَىٰ</span><svg class="box-svg" viewBox="0 0 200 110" preserveAspectRatio="none"><rect class="box-rect" x="3" y="3" width="194" height="104" rx="14" ry="14" pathLength="100" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg></span></div>
+          <div class="trans" id="trans-b1">Dan kelak Tuhanmu pasti memberimu, sampai engkau ridha.</div>
+          <div class="source" id="source-b1">QS. Ad-Dhuha 93:5 · سورة الضحى</div>
+          <div class="note" id="note-b1">Turun saat Nabi Muhammad berduka. Allah menjawab dengan janji, bukan syarat.</div>
+        </div>
+    </section>
+    <section id="beat-2" class="beat beat-bars">
+      
+      <svg class="object-svg" viewBox="0 0 1080 1920">
+        <defs>
+          <radialGradient id="pastGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#8FA3C6" stop-opacity="0.55"/>
+            <stop offset="100%" stop-color="#8FA3C6" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <line id="bar-track" x1="808" y1="1180" x2="296" y2="1180" stroke="#6C7891"
+              stroke-width="2" stroke-dasharray="9 13" stroke-linecap="round" opacity="0"/>
+        <g id="bar-past" opacity="0">
+          <circle cx="808" cy="1180" r="26" fill="url(#pastGlow)" opacity="0.7"/>
+          <circle cx="808" cy="1180" r="9" fill="#7C8DAE"/>
+        </g>
+        <g id="bar-orb" opacity="0">
+          <circle cx="0" cy="0" r="58" fill="url(#orbGlow)"/>
+          <circle cx="0" cy="0" r="16" fill="#FFF6E0"/>
+        </g>
+        <text x="270" y="1278" text-anchor="middle" fill="#E9CE93" font-family="Amiri, serif"
+              font-size="38" font-weight="700" dir="rtl">الْآخِرَةُ</text>
+        <text x="270" y="1316" text-anchor="middle" fill="#D9CFB4" font-family="Poppins, sans-serif"
+              font-size="20" font-weight="500">yang menanti</text>
+        <text x="808" y="1278" text-anchor="middle" fill="#8E9BB0" font-family="Amiri, serif"
+              font-size="33" font-weight="700" dir="rtl">الْأُولَىٰ</text>
+        <text x="808" y="1316" text-anchor="middle" fill="#8A94A8" font-family="Poppins, sans-serif"
+              font-size="19" font-weight="500">yang lalu</text>
+      </svg>
+      
+        <div class="verse-block" id="text-b2">
+          <div class="ar-hero" dir="rtl" lang="ar" style="font-size:56px"><span class="ar-word">وَلَلْآخِرَةُ</span> <span class="ar-box" id="box-b2"><span class="ar-word-text">خَيْرٌ</span><svg class="box-svg" viewBox="0 0 200 110" preserveAspectRatio="none"><rect class="box-rect" x="3" y="3" width="194" height="104" rx="14" ry="14" pathLength="100" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg></span> <span class="ar-word">لَّكَ</span> <span class="ar-word">مِنَ</span> <span class="ar-word">الْأُولَىٰ</span></div>
+          <div class="trans" id="trans-b2">Dan apa yang menantimu itu lebih baik daripada yang telah lewat.</div>
+          <div class="source" id="source-b2">QS. Ad-Dhuha 93:4 · سورة الضحى</div>
+          
+        </div>
+    </section>
+    <section id="beat-3" class="beat beat-witnesses">
+      <svg class="object-svg" viewBox="0 0 1080 1920">
+      <g id="wit-icon-1" transform="translate(300, 1276)">
+        <circle class="icon-aura" cx="0" cy="0" r="92" fill="url(#orbGlow)" opacity="0"/>
+        <g class="icon-anim" stroke="#5B6C8E" stroke-width="2.6" fill="none"
+           stroke-linecap="round" stroke-linejoin="round"><path d="M-52 -6 L0 -54 L52 -6"/><path d="M-38 -18 L-38 44 L38 44 L38 -18"/><path d="M0 -14 C-16 -14 -20 -4 -20 10 C-20 24 0 34 0 34 C0 34 20 24 20 10 C20 -4 16 -14 0 -14 Z"/></g>
+      </g>
+
+      <g id="wit-icon-2" transform="translate(540, 1276)">
+        <circle class="icon-aura" cx="0" cy="0" r="92" fill="url(#orbGlow)" opacity="0"/>
+        <g class="icon-anim" stroke="#5B6C8E" stroke-width="2.6" fill="none"
+           stroke-linecap="round" stroke-linejoin="round"><polygon points="0,-56 13,-14 56,0 13,14 0,56 -13,14 -56,0 -13,-14"/><polygon points="0,-30 8,-8 30,0 8,8 0,30 -8,8 -30,0 -8,-8" transform="rotate(45)"/><circle cx="0" cy="0" r="5"/></g>
+      </g>
+
+      <g id="wit-icon-3" transform="translate(780, 1276)">
+        <circle class="icon-aura" cx="0" cy="0" r="92" fill="url(#orbGlow)" opacity="0"/>
+        <g class="icon-anim" stroke="#5B6C8E" stroke-width="2.6" fill="none"
+           stroke-linecap="round" stroke-linejoin="round"><line x1="0" y1="50" x2="0" y2="-48"/><path d="M0 -48 Q-19 -33, 0 -18 Q19 -33, 0 -48 Z"/><path d="M0 -16 Q-30 -27, -26 -4 Q-11 3, 0 -10"/><path d="M0 -16 Q30 -27, 26 -4 Q11 3, 0 -10"/><path d="M0 8 Q-32 -3, -28 20 Q-13 27, 0 14"/><path d="M0 8 Q32 -3, 28 20 Q13 27, 0 14"/><path d="M0 30 Q-26 22, -22 41 Q-9 46, 0 36"/><path d="M0 30 Q26 22, 22 41 Q9 46, 0 36"/></g>
+      </g></svg>
+      
+        <div class="wit-rows">
+      <div class="wit-row" id="wit-1">
+        <div class="wit-badge">1</div>
+        <div class="wit-ar" dir="rtl" lang="ar">
+          <span class="ar-word">أَلَمْ يَجِدْكَ</span>
+          <span class="ar-box" id="box-w1a"><span class="ar-word-text">يَتِيمًا</span><svg class="box-svg" viewBox="0 0 200 110" preserveAspectRatio="none"><rect class="box-rect" x="3" y="3" width="194" height="104" rx="14" ry="14" pathLength="100" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg></span>
+          <span class="ar-box"><span class="ar-word-text">فَآوَىٰ</span><svg class="box-svg" viewBox="0 0 200 110" preserveAspectRatio="none"><rect class="box-rect blue" x="3" y="3" width="194" height="104" rx="14" ry="14" pathLength="100" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg></span>
+        </div>
+      </div>
+      <div class="wit-row" id="wit-2">
+        <div class="wit-badge">2</div>
+        <div class="wit-ar" dir="rtl" lang="ar">
+          <span class="ar-word">وَوَجَدَكَ</span>
+          <span class="ar-box" id="box-w2a"><span class="ar-word-text">ضَالًّا</span><svg class="box-svg" viewBox="0 0 200 110" preserveAspectRatio="none"><rect class="box-rect" x="3" y="3" width="194" height="104" rx="14" ry="14" pathLength="100" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg></span>
+          <span class="ar-box"><span class="ar-word-text">فَهَدَىٰ</span><svg class="box-svg" viewBox="0 0 200 110" preserveAspectRatio="none"><rect class="box-rect blue" x="3" y="3" width="194" height="104" rx="14" ry="14" pathLength="100" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg></span>
+        </div>
+      </div>
+      <div class="wit-row" id="wit-3">
+        <div class="wit-badge">3</div>
+        <div class="wit-ar" dir="rtl" lang="ar">
+          <span class="ar-word">وَوَجَدَكَ</span>
+          <span class="ar-box" id="box-w3a"><span class="ar-word-text">عَائِلًا</span><svg class="box-svg" viewBox="0 0 200 110" preserveAspectRatio="none"><rect class="box-rect" x="3" y="3" width="194" height="104" rx="14" ry="14" pathLength="100" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg></span>
+          <span class="ar-box"><span class="ar-word-text">فَأَغْنَىٰ</span><svg class="box-svg" viewBox="0 0 200 110" preserveAspectRatio="none"><rect class="box-rect blue" x="3" y="3" width="194" height="104" rx="14" ry="14" pathLength="100" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg></span>
+        </div>
+      </div></div>
+        <div class="wit-source">QS. Ad-Dhuha 93:6–8 · سورة الضحى</div>
+        <div class="wit-mapping"><div class="map-line" id="map-1"><span class="map-id">yatim</span><span class="map-arrow">→</span><span class="map-target">dilindungi</span></div><div class="map-line" id="map-2"><span class="map-id">tersesat</span><span class="map-arrow">→</span><span class="map-target">dituntun</span></div><div class="map-line" id="map-3"><span class="map-id">kekurangan</span><span class="map-arrow">→</span><span class="map-target">dicukupkan</span></div></div>
+        <div id="eq">
+          <div class="eq-side" id="eq-left">
+            <div class="eq-num blue">3</div>
+            <div class="eq-cap">Dia menemukanmu</div>
+            <div class="eq-ar" dir="rtl" lang="ar">وجدك</div>
+          </div>
+          <div class="eq-arrow" id="eq-arrow">→</div>
+          <div class="eq-side" id="eq-right">
+            <div class="eq-num">3</div>
+            <div class="eq-cap">Dia memberimu</div>
+            <div class="eq-ar" dir="rtl" lang="ar">أعطاك</div>
+          </div>
+        </div>
+        <div id="conclusion">
+          <div class="conc-ar" dir="rtl" lang="ar">فَعَلَهَا مِنْ قَبْلُ، وَسَيَفْعَلُهَا مِنْ بَعْد</div>
+          <div class="conc-id">Dia sudah melakukannya. Dia akan melakukannya lagi.</div>
+        </div>
+    </section>
+    <section id="beat-4" class="beat beat-tree">
+      
+      <svg class="object-svg" viewBox="0 0 1080 1920">
+        <g id="tree">
+          <g id="tree-limbs">
+        <path class="tree-branch" d="M540 1478 L540 1232" fill="none" stroke="#070A12" stroke-width="16.0" stroke-linecap="round"/>
+        <path class="tree-branch" d="M540.0 1244.0 Q526.2 1199.5 499.2 1161.6" fill="none" stroke="#070A12" stroke-width="10.4" stroke-linecap="round"/>
+        <path class="tree-branch" d="M499.2 1161.6 Q467.4 1145.9 442.1 1121.2" fill="none" stroke="#070A12" stroke-width="6.76" stroke-linecap="round"/>
+        <path class="tree-branch" d="M442.1 1121.2 Q415.2 1123.1 389.1 1116.6" fill="none" stroke="#070A12" stroke-width="4.39" stroke-linecap="round"/>
+        <path class="tree-branch" d="M389.1 1116.6 Q372.7 1128.8 353.3 1135.2" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M353.3 1135.2 Q348.2 1149.9 338.8 1162.3" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M338.8 1162.3 Q342.3 1173.6 342.1 1185.4" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M338.8 1162.3 Q329.1 1169.0 317.7 1172.3" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M353.3 1135.2 Q337.8 1135.8 322.8 1131.5" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M322.8 1131.5 Q313.6 1138.9 302.5 1143.0" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M322.8 1131.5 Q313.1 1124.9 305.9 1115.5" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M353.3 1135.2 Q344.5 1143.2 333.7 1148.1" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M333.7 1148.1 Q331.9 1156.9 327.5 1164.7" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M333.7 1148.1 Q324.7 1149.0 315.9 1147.1" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M389.1 1116.6 Q371.1 1107.0 357.0 1092.2" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M357.0 1092.2 Q341.6 1093.8 326.4 1090.6" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M326.4 1090.6 Q317.7 1098.6 306.9 1103.5" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M326.4 1090.6 Q316.1 1084.7 308.3 1075.8" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M357.0 1092.2 Q349.8 1078.4 347.4 1063.0" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M347.4 1063.0 Q336.8 1057.8 328.3 1049.5" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M347.4 1063.0 Q349.2 1051.4 354.6 1040.8" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M357.0 1092.2 Q346.0 1087.6 337.0 1079.9" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M337.0 1079.9 Q328.3 1082.1 319.3 1081.4" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M337.0 1079.9 Q332.4 1072.2 330.4 1063.4" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M442.1 1121.2 Q427.3 1098.7 420.2 1072.8" fill="none" stroke="#070A12" stroke-width="4.39" stroke-linecap="round"/>
+        <path class="tree-branch" d="M420.2 1072.8 Q401.5 1064.4 386.4 1050.6" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M386.4 1050.6 Q371.1 1053.4 355.7 1051.2" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M355.7 1051.2 Q347.6 1059.8 337.2 1065.4" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M355.7 1051.2 Q345.1 1046.0 336.7 1037.7" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M386.4 1050.6 Q378.3 1037.3 374.7 1022.2" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M374.7 1022.2 Q363.8 1017.8 354.8 1010.1" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M374.7 1022.2 Q375.8 1010.4 380.4 999.6" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M386.4 1050.6 Q375.2 1046.9 365.6 1039.8" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M365.6 1039.8 Q357.1 1042.5 348.0 1042.5" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M365.6 1039.8 Q360.4 1032.4 357.8 1023.8" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M420.2 1072.8 Q419.8 1052.3 425.8 1032.8" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M425.8 1032.8 Q416.8 1020.1 412.2 1005.3" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M412.2 1005.3 Q401.0 1001.6 391.4 994.6" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M412.2 1005.3 Q412.4 993.5 416.2 982.3" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M425.8 1032.8 Q434.3 1019.8 446.5 1010.1" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M446.5 1010.1 Q445.9 998.3 448.9 986.9" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M446.5 1010.1 Q457.6 1006.0 469.4 1005.6" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M425.8 1032.8 Q424.4 1021.0 426.7 1009.4" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M426.7 1009.4 Q420.6 1002.8 416.8 994.6" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M426.7 1009.4 Q431.2 1001.5 437.9 995.5" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M442.1 1121.2 Q424.7 1110.3 411.5 1094.6" fill="none" stroke="#070A12" stroke-width="3.38" stroke-linecap="round"/>
+        <path class="tree-branch" d="M411.5 1094.6 Q395.9 1094.7 381.0 1089.9" fill="none" stroke="#070A12" stroke-width="2.2" stroke-linecap="round"/>
+        <path class="tree-branch" d="M381.0 1089.9 Q371.3 1096.7 359.9 1100.1" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M359.9 1100.1 Q357.0 1108.6 351.6 1115.8" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M359.9 1100.1 Q350.9 1099.9 342.4 1096.8" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M381.0 1089.9 Q371.2 1083.3 363.9 1074.0" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M363.9 1074.0 Q354.9 1074.3 346.2 1071.9" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M363.9 1074.0 Q360.8 1065.5 360.6 1056.5" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M381.0 1089.9 Q372.0 1090.9 363.2 1089.0" fill="none" stroke="#070A12" stroke-width="1.1" stroke-linecap="round"/>
+        <path class="tree-branch" d="M363.2 1089.0 Q358.1 1093.7 351.8 1096.5" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M363.2 1089.0 Q357.2 1085.6 352.6 1080.4" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M411.5 1094.6 Q404.7 1080.5 402.7 1065.0" fill="none" stroke="#070A12" stroke-width="2.2" stroke-linecap="round"/>
+        <path class="tree-branch" d="M402.7 1065.0 Q392.4 1059.1 384.5 1050.3" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M384.5 1050.3 Q375.5 1051.3 366.7 1049.5" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M384.5 1050.3 Q380.8 1042.0 380.0 1033.1" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M402.7 1065.0 Q404.5 1053.3 409.8 1042.7" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M409.8 1042.7 Q405.6 1034.7 404.1 1025.9" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M409.8 1042.7 Q416.2 1036.4 424.2 1032.3" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M402.7 1065.0 Q397.9 1057.3 395.9 1048.5" fill="none" stroke="#070A12" stroke-width="1.1" stroke-linecap="round"/>
+        <path class="tree-branch" d="M395.9 1048.5 Q389.5 1045.9 384.3 1041.4" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M395.9 1048.5 Q396.5 1041.6 399.2 1035.3" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M499.2 1161.6 Q494.8 1126.4 501.6 1091.7" fill="none" stroke="#070A12" stroke-width="6.76" stroke-linecap="round"/>
+        <path class="tree-branch" d="M501.6 1091.7 Q485.2 1070.3 476.4 1044.9" fill="none" stroke="#070A12" stroke-width="4.39" stroke-linecap="round"/>
+        <path class="tree-branch" d="M476.4 1044.9 Q457.2 1037.9 441.1 1025.2" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M441.1 1025.2 Q426.1 1029.0 410.6 1027.9" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M410.6 1027.9 Q403.1 1037.0 393.1 1043.4" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M410.6 1027.9 Q399.6 1023.5 390.6 1015.8" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M441.1 1025.2 Q432.1 1012.5 427.5 997.7" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M427.5 997.7 Q416.3 994.0 406.8 987.0" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M427.5 997.7 Q427.7 985.9 431.6 974.7" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M441.1 1025.2 Q429.6 1022.2 419.7 1015.8" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M419.7 1015.8 Q411.3 1019.2 402.3 1019.8" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M419.7 1015.8 Q414.0 1008.8 410.7 1000.4" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M476.4 1044.9 Q474.6 1024.6 479.2 1004.6" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M479.2 1004.6 Q469.3 992.6 463.7 978.2" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M463.7 978.2 Q452.2 975.3 442.2 968.9" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M463.7 978.2 Q463.0 966.4 466.1 955.0" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M479.2 1004.6 Q486.8 991.1 498.2 980.6" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M498.2 980.6 Q496.8 968.9 499.1 957.3" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M498.2 980.6 Q509.0 975.7 520.8 974.5" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M479.2 1004.6 Q477.0 993.0 478.5 981.2" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M478.5 981.2 Q471.9 975.1 467.5 967.2" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M478.5 981.2 Q482.4 973.1 488.6 966.6" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M501.6 1091.7 Q512.2 1067.0 530.1 1046.8" fill="none" stroke="#070A12" stroke-width="4.39" stroke-linecap="round"/>
+        <path class="tree-branch" d="M530.1 1046.8 Q526.8 1026.6 530.1 1006.4" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M530.1 1006.4 Q519.4 995.1 512.7 981.1" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M512.7 981.1 Q501.1 979.0 490.7 973.4" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M512.7 981.1 Q511.3 969.4 513.5 957.8" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M530.1 1006.4 Q536.7 992.4 547.4 981.1" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M547.4 981.1 Q545.1 969.5 546.6 957.8" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M547.4 981.1 Q557.8 975.5 569.4 973.4" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M530.1 1006.4 Q527.0 995.0 527.7 983.1" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M527.7 983.1 Q520.7 977.5 515.8 969.9" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M527.7 983.1 Q531.0 974.7 536.8 967.8" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M530.1 1046.8 Q546.9 1035.3 566.6 1029.6" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M566.6 1029.6 Q572.2 1015.1 582.1 1003.1" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M582.1 1003.1 Q579.0 991.7 579.7 979.9" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M582.1 1003.1 Q592.1 996.8 603.5 993.9" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M566.6 1029.6 Q582.1 1029.6 596.9 1034.4" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M596.9 1034.4 Q606.4 1027.4 617.6 1023.8" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M596.9 1034.4 Q606.4 1041.5 613.2 1051.1" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M566.6 1029.6 Q575.7 1021.9 586.7 1017.5" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M586.7 1017.5 Q588.8 1008.8 593.5 1001.1" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M586.7 1017.5 Q595.7 1016.9 604.4 1019.2" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M501.6 1091.7 Q501.1 1071.2 507.1 1051.5" fill="none" stroke="#070A12" stroke-width="3.38" stroke-linecap="round"/>
+        <path class="tree-branch" d="M507.1 1051.5 Q498.4 1038.5 494.2 1023.5" fill="none" stroke="#070A12" stroke-width="2.2" stroke-linecap="round"/>
+        <path class="tree-branch" d="M494.2 1023.5 Q483.2 1019.1 474.1 1011.4" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M474.1 1011.4 Q465.4 1013.7 456.4 1013.1" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M474.1 1011.4 Q469.4 1003.8 467.3 995.0" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M494.2 1023.5 Q494.3 1011.6 498.2 1000.4" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M498.2 1000.4 Q492.9 993.1 490.2 984.5" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M498.2 1000.4 Q503.6 993.2 511.0 988.1" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M494.2 1023.5 Q488.5 1016.5 485.2 1008.1" fill="none" stroke="#070A12" stroke-width="1.1" stroke-linecap="round"/>
+        <path class="tree-branch" d="M485.2 1008.1 Q478.5 1006.4 472.7 1002.7" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M485.2 1008.1 Q484.8 1001.2 486.6 994.6" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M507.1 1051.5 Q515.1 1038.1 526.9 1027.9" fill="none" stroke="#070A12" stroke-width="2.2" stroke-linecap="round"/>
+        <path class="tree-branch" d="M526.9 1027.9 Q526.2 1016.1 529.3 1004.6" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M529.3 1004.6 Q523.5 997.7 520.2 989.3" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M529.3 1004.6 Q534.2 997.1 541.2 991.4" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M526.9 1027.9 Q537.7 1023.0 549.5 1021.7" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M549.5 1021.7 Q553.9 1013.8 560.5 1007.7" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M549.5 1021.7 Q558.3 1023.5 566.1 1028.0" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M526.9 1027.9 Q530.8 1019.7 537.0 1013.2" fill="none" stroke="#070A12" stroke-width="1.1" stroke-linecap="round"/>
+        <path class="tree-branch" d="M537.0 1013.2 Q535.7 1006.4 536.5 999.6" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M537.0 1013.2 Q543.1 1009.9 549.8 1008.7" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M540.0 1244.0 Q567.0 1206.0 580.8 1161.6" fill="none" stroke="#070A12" stroke-width="10.4" stroke-linecap="round"/>
+        <path class="tree-branch" d="M580.8 1161.6 Q574.0 1126.8 578.4 1091.7" fill="none" stroke="#070A12" stroke-width="6.76" stroke-linecap="round"/>
+        <path class="tree-branch" d="M578.4 1091.7 Q560.6 1071.5 549.9 1046.8" fill="none" stroke="#070A12" stroke-width="4.39" stroke-linecap="round"/>
+        <path class="tree-branch" d="M549.9 1046.8 Q530.3 1041.1 513.4 1029.6" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M513.4 1029.6 Q498.7 1034.4 483.1 1034.4" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M483.1 1034.4 Q476.3 1044.1 466.8 1051.1" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M483.1 1034.4 Q471.9 1030.8 462.4 1023.8" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M513.4 1029.6 Q503.5 1017.6 497.9 1003.1" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M497.9 1003.1 Q486.5 1000.2 476.5 993.9" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M497.9 1003.1 Q497.3 991.3 500.3 979.9" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M513.4 1029.6 Q501.8 1027.4 491.3 1021.7" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M491.3 1021.7 Q483.2 1025.7 474.3 1026.9" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M491.3 1021.7 Q485.2 1015.2 481.4 1007.0" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M549.9 1046.8 Q546.7 1026.6 549.9 1006.4" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M549.9 1006.4 Q539.3 995.1 532.6 981.1" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M532.6 981.1 Q521.0 979.0 510.6 973.4" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M532.6 981.1 Q531.2 969.4 533.4 957.8" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M549.9 1006.4 Q556.6 992.4 567.3 981.1" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M567.3 981.1 Q565.0 969.5 566.5 957.8" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M567.3 981.1 Q577.7 975.5 589.3 973.4" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M549.9 1006.4 Q546.9 995.0 547.6 983.1" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M547.6 983.1 Q540.6 977.5 535.7 969.9" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M547.6 983.1 Q550.9 974.7 556.7 967.8" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M578.4 1091.7 Q587.3 1066.3 603.6 1044.9" fill="none" stroke="#070A12" stroke-width="4.39" stroke-linecap="round"/>
+        <path class="tree-branch" d="M603.6 1044.9 Q599.0 1025.0 600.8 1004.6" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M600.8 1004.6 Q589.4 994.1 581.8 980.6" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M581.8 980.6 Q570.0 979.3 559.2 974.5" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M581.8 980.6 Q579.5 969.0 580.9 957.3" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M600.8 1004.6 Q606.5 990.2 616.3 978.2" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M616.3 978.2 Q613.3 966.8 613.9 955.0" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M616.3 978.2 Q626.3 971.8 637.8 968.9" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M600.8 1004.6 Q597.0 993.4 596.9 981.6" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M596.9 981.6 Q589.4 976.4 584.0 969.2" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M596.9 981.6 Q599.6 973.0 604.8 965.6" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M603.6 1044.9 Q619.7 1032.2 638.9 1025.2" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M638.9 1025.2 Q643.5 1010.3 652.5 997.7" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M652.5 997.7 Q648.6 986.5 648.4 974.7" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M652.5 997.7 Q662.0 990.7 673.2 987.0" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M638.9 1025.2 Q654.4 1024.1 669.4 1027.9" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M669.4 1027.9 Q678.4 1020.3 689.4 1015.8" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M669.4 1027.9 Q679.4 1034.2 686.9 1043.4" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M638.9 1025.2 Q647.4 1016.9 658.1 1011.7" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M658.1 1011.7 Q659.6 1002.9 663.7 994.9" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M658.1 1011.7 Q667.0 1010.5 675.9 1012.2" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M578.4 1091.7 Q576.5 1071.2 581.0 1051.2" fill="none" stroke="#070A12" stroke-width="3.38" stroke-linecap="round"/>
+        <path class="tree-branch" d="M581.0 1051.2 Q571.5 1038.9 566.3 1024.2" fill="none" stroke="#070A12" stroke-width="2.2" stroke-linecap="round"/>
+        <path class="tree-branch" d="M566.3 1024.2 Q555.0 1020.5 545.4 1013.5" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M545.4 1013.5 Q536.8 1016.4 527.8 1016.5" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M545.4 1013.5 Q540.1 1006.2 537.4 997.6" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M566.3 1024.2 Q565.6 1012.3 568.6 1000.9" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M568.6 1000.9 Q562.8 993.9 559.5 985.5" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M568.6 1000.9 Q573.5 993.3 580.5 987.7" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M566.3 1024.2 Q560.0 1017.6 556.2 1009.4" fill="none" stroke="#070A12" stroke-width="1.1" stroke-linecap="round"/>
+        <path class="tree-branch" d="M556.2 1009.4 Q549.4 1008.2 543.3 1004.9" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M556.2 1009.4 Q555.3 1002.6 556.6 995.8" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M581.0 1051.2 Q588.1 1037.3 599.2 1026.3" fill="none" stroke="#070A12" stroke-width="2.2" stroke-linecap="round"/>
+        <path class="tree-branch" d="M599.2 1026.3 Q597.7 1014.6 599.9 1002.9" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M599.9 1002.9 Q593.7 996.4 589.8 988.3" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M599.9 1002.9 Q604.3 995.0 610.9 988.9" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M599.2 1026.3 Q609.6 1020.6 621.3 1018.5" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M621.3 1018.5 Q625.1 1010.3 631.2 1003.7" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M621.3 1018.5 Q630.2 1019.7 638.3 1023.6" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M599.2 1026.3 Q602.5 1017.9 608.2 1010.9" fill="none" stroke="#070A12" stroke-width="1.1" stroke-linecap="round"/>
+        <path class="tree-branch" d="M608.2 1010.9 Q606.4 1004.2 606.8 997.4" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M608.2 1010.9 Q614.0 1007.2 620.7 1005.5" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M580.8 1161.6 Q606.2 1136.8 637.9 1121.2" fill="none" stroke="#070A12" stroke-width="6.76" stroke-linecap="round"/>
+        <path class="tree-branch" d="M637.9 1121.2 Q645.0 1095.2 659.8 1072.8" fill="none" stroke="#070A12" stroke-width="4.39" stroke-linecap="round"/>
+        <path class="tree-branch" d="M659.8 1072.8 Q653.8 1053.2 654.2 1032.8" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M654.2 1032.8 Q642.0 1023.1 633.5 1010.1" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M633.5 1010.1 Q621.7 1009.7 610.6 1005.6" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M633.5 1010.1 Q630.4 998.7 631.1 986.9" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M654.2 1032.8 Q658.8 1017.9 667.8 1005.3" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M667.8 1005.3 Q664.0 994.1 663.8 982.3" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M667.8 1005.3 Q677.3 998.3 688.6 994.6" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M654.2 1032.8 Q649.6 1021.8 648.6 1010.0" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M648.6 1010.0 Q640.9 1005.4 635.0 998.6" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M648.6 1010.0 Q650.7 1001.3 655.5 993.6" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M659.8 1072.8 Q674.9 1059.0 693.6 1050.6" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M693.6 1050.6 Q697.2 1035.5 705.3 1022.2" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M705.3 1022.2 Q700.6 1011.4 699.6 999.6" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M705.3 1022.2 Q714.3 1014.6 725.2 1010.1" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M693.6 1050.6 Q709.0 1048.4 724.3 1051.2" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M724.3 1051.2 Q732.7 1042.9 743.3 1037.7" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M724.3 1051.2 Q734.7 1056.8 742.8 1065.4" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M693.6 1050.6 Q701.5 1041.8 711.8 1035.9" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M711.8 1035.9 Q712.7 1026.9 716.3 1018.6" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M711.8 1035.9 Q720.6 1034.0 729.6 1035.0" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M637.9 1121.2 Q664.0 1114.7 690.9 1116.6" fill="none" stroke="#070A12" stroke-width="4.39" stroke-linecap="round"/>
+        <path class="tree-branch" d="M690.9 1116.6 Q705.0 1101.8 723.0 1092.2" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M723.0 1092.2 Q725.5 1076.8 732.6 1063.0" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M732.6 1063.0 Q727.3 1052.5 725.4 1040.8" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M732.6 1063.0 Q741.1 1054.8 751.7 1049.5" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M723.0 1092.2 Q738.2 1088.9 753.6 1090.6" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M753.6 1090.6 Q761.5 1081.8 771.7 1075.8" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M753.6 1090.6 Q764.4 1095.5 773.1 1103.5" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M723.0 1092.2 Q730.3 1082.8 740.1 1076.2" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M740.1 1076.2 Q740.4 1067.2 743.4 1058.7" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M740.1 1076.2 Q748.8 1073.7 757.8 1074.1" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M690.9 1116.6 Q710.3 1123.1 726.7 1135.2" fill="none" stroke="#070A12" stroke-width="2.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M726.7 1135.2 Q741.6 1131.0 757.2 1131.5" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M757.2 1131.5 Q764.4 1122.2 774.1 1115.5" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M757.2 1131.5 Q768.2 1135.7 777.5 1143.0" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M726.7 1135.2 Q736.1 1147.6 741.2 1162.3" fill="none" stroke="#070A12" stroke-width="1.86" stroke-linecap="round"/>
+        <path class="tree-branch" d="M741.2 1162.3 Q752.5 1165.6 762.3 1172.3" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M741.2 1162.3 Q741.4 1174.1 737.9 1185.4" fill="none" stroke="#070A12" stroke-width="1.21" stroke-linecap="round"/>
+        <path class="tree-branch" d="M726.7 1135.2 Q738.3 1137.8 748.5 1143.9" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M748.5 1143.9 Q756.7 1140.3 765.7 1139.4" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M748.5 1143.9 Q754.4 1150.7 757.9 1159.0" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M637.9 1121.2 Q654.0 1108.4 673.2 1101.2" fill="none" stroke="#070A12" stroke-width="3.38" stroke-linecap="round"/>
+        <path class="tree-branch" d="M673.2 1101.2 Q678.3 1086.4 687.7 1074.0" fill="none" stroke="#070A12" stroke-width="2.2" stroke-linecap="round"/>
+        <path class="tree-branch" d="M687.7 1074.0 Q684.6 1062.5 685.1 1050.7" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M685.1 1050.7 Q678.0 1045.1 673.1 1037.6" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M685.1 1050.7 Q688.4 1042.3 694.1 1035.3" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M687.7 1074.0 Q697.2 1066.9 708.5 1063.1" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M708.5 1063.1 Q711.1 1054.5 716.3 1047.2" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M708.5 1063.1 Q717.5 1063.1 726.1 1065.9" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M687.7 1074.0 Q689.8 1065.2 694.5 1057.4" fill="none" stroke="#070A12" stroke-width="1.1" stroke-linecap="round"/>
+        <path class="tree-branch" d="M694.5 1057.4 Q691.8 1051.1 691.2 1044.3" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M694.5 1057.4 Q699.7 1053.0 706.1 1050.4" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M673.2 1101.2 Q688.7 1099.5 704.0 1102.7" fill="none" stroke="#070A12" stroke-width="2.2" stroke-linecap="round"/>
+        <path class="tree-branch" d="M704.0 1102.7 Q713.0 1095.0 723.9 1090.4" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M723.9 1090.4 Q726.0 1081.6 730.6 1073.9" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M723.9 1090.4 Q732.9 1089.8 741.7 1091.9" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M704.0 1102.7 Q714.4 1108.3 722.6 1116.9" fill="none" stroke="#070A12" stroke-width="1.43" stroke-linecap="round"/>
+        <path class="tree-branch" d="M722.6 1116.9 Q731.6 1115.6 740.4 1117.1" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M722.6 1116.9 Q726.5 1125.0 727.7 1133.9" fill="none" stroke="#070A12" stroke-width="0.93" stroke-linecap="round"/>
+        <path class="tree-branch" d="M704.0 1102.7 Q712.8 1100.8 721.8 1101.8" fill="none" stroke="#070A12" stroke-width="1.1" stroke-linecap="round"/>
+        <path class="tree-branch" d="M721.8 1101.8 Q726.4 1096.6 732.3 1093.2" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+        <path class="tree-branch" d="M721.8 1101.8 Q728.1 1104.6 733.2 1109.3" fill="none" stroke="#070A12" stroke-width="0.71" stroke-linecap="round"/>
+          </g>
+        </g>
+      </svg>
+      
+        <div class="verse-block" id="text-b4">
+          <div class="ar-hero" dir="rtl" lang="ar" style="font-size:42px"><span class="ar-word">إِن</span> <span class="ar-word">يَعْلَمَ</span> <span class="ar-word">اللَّهُ</span> <span class="ar-word">فِي</span> <span class="ar-word">قُلُوبِكُمْ</span> <span class="ar-word">خَيْرًا</span> <span class="ar-word">يُؤْتِكُمْ</span> <span class="ar-box" id="box-b4"><span class="ar-word-text">خَيْرًا مِّمَّا</span><svg class="box-svg" viewBox="0 0 200 110" preserveAspectRatio="none"><rect class="box-rect" x="3" y="3" width="194" height="104" rx="14" ry="14" pathLength="100" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg></span> <span class="ar-word">أُخِذَ</span> <span class="ar-word">مِنكُمْ</span></div>
+          <div class="trans" id="trans-b4">Jika Allah mengetahui kebaikan di hatimu, Dia akan memberimu yang lebih baik dari yang diambil darimu.</div>
+          <div class="source" id="source-b4">QS. Al-Anfal 8:70 · سورة الأنفال</div>
+          
+        </div>
+    </section>
+    <section id="beat-5" class="beat beat-cloud">
+      
+      <svg class="object-svg" viewBox="0 0 1080 1920">
+        <defs>
+          <radialGradient id="cloudShade" cx="46%" cy="24%" r="82%">
+            <stop offset="0%" stop-color="#3A435C"/>
+            <stop offset="58%" stop-color="#2B3348"/>
+            <stop offset="100%" stop-color="#20273A"/>
+          </radialGradient>
+        </defs>
+        <g id="clouds" transform="translate(356, 1126) scale(0.74)">
+          <g id="cloud-a">
+            <path d="M-214 26 C-220 -20 -184 -54 -134 -50 C-126 -104 -66 -130 -16 -110
+                     C16 -148 92 -148 126 -112 C176 -118 214 -84 214 -42
+                     C238 -30 250 -4 250 18 C250 40 236 54 214 54
+                     L-186 54 C-206 54 -216 44 -214 26 Z" fill="url(#cloudShade)"/>
+          </g>
+          <g id="cloud-b" opacity="0.0">
+            <path d="M-120 30 C-122 -2 -92 -24 -58 -18 C-50 -54 -2 -68 26 -46
+                     C52 -74 104 -68 122 -34 C160 -32 182 0 174 26
+                     C166 52 132 60 106 58 L-86 58 C-112 56 -120 44 -120 30 Z" fill="#333B52"/>
+          </g>
+        </g>
+        <g id="rain-streaks"></g>
+        <g id="wildflowers"></g>
+      </svg>
+      
+        <div class="verse-block" id="text-b5">
+          <div class="ar-hero" dir="rtl" lang="ar" style="font-size:44px"><span class="ar-word">وَعَسَىٰ</span> <span class="ar-word">أَن</span> <span class="ar-word">تَكْرَهُوا</span> <span class="ar-word">شَيْئًا</span> <span class="ar-word">وَهُوَ</span> <span class="ar-box" id="box-b5"><span class="ar-word-text">خَيْرٌ لَّكُمْ</span><svg class="box-svg" viewBox="0 0 200 110" preserveAspectRatio="none"><rect class="box-rect" x="3" y="3" width="194" height="104" rx="14" ry="14" pathLength="100" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg></span></div>
+          <div class="trans" id="trans-b5">Bisa jadi kamu membenci sesuatu, padahal itu baik bagimu.</div>
+          <div class="source" id="source-b5">QS. Al-Baqarah 2:216 · سورة البقرة</div>
+          
+        </div>
+    </section>
+    <section id="beat-6" class="beat beat-orbs">
+      
+      <svg class="object-svg" viewBox="0 0 1080 1920">
+        <g id="sun-orbs" transform="translate(540, 1272)"></g>
+        <g id="heart">
+          <path d="M540 826 C533 817, 514 820, 514 836 C514 852 530 863 540 871
+                   C550 863 566 852 566 836 C566 820 547 817 540 826 Z"
+                fill="#E9CE93" opacity="0.96"/>
+          <path d="M540 833 C535 827, 522 829, 522 839 C522 850 533 857 540 863
+                   C547 857 558 850 558 839 C558 829 545 827 540 833 Z"
+                fill="#FFF2D4" opacity="0.5"/>
+        </g>
+      </svg>
+      
+        <div class="verse-block" id="text-b6">
+          <div class="ar-hero" dir="rtl" lang="ar" style="font-size:52px"><span class="ar-word">لَئِن</span> <span class="ar-word">شَكَرْتُمْ</span> <span class="ar-box" id="box-b6"><span class="ar-word-text">لَأَزِيدَنَّكُمْ</span><svg class="box-svg" viewBox="0 0 200 110" preserveAspectRatio="none"><rect class="box-rect" x="3" y="3" width="194" height="104" rx="14" ry="14" pathLength="100" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg></span></div>
+          <div class="trans" id="trans-b6">Jika kamu bersyukur, pasti Aku akan menambah (nikmat) kepadamu.</div>
+          <div class="source" id="source-b6">QS. Ibrahim 14:7 · سورة إبراهيم</div>
+          
+        </div>
+        <div id="cta" class="cta">
+          <div class="cta-ar" dir="rtl" lang="ar">اُكْتُبِ الْحَمْدَ لِلَّهِ… وَانْتَظِرْ عَطَاءَهُ</div>
+          <div class="cta-id">Tulis “Alhamdulillah” di komentar, lalu tunggu hadiah-Nya.</div>
+        </div>
+        <div id="count-16" class="count">×16</div>
+        <div id="count-64" class="count">×64</div>
+    </section></div>
+  <div id="outro">
+    <div id="outro-veil"></div>
+    <div class="outro-lock">
+      <div id="outro-emblem">
+    <svg class="outro-badge" viewBox="-110 -110 220 220">
+      <rect class="badge-sq" x="-74" y="-74" width="148" height="148" rx="6"
+            fill="rgba(7,10,18,.72)" stroke="#E9CE93" stroke-width="2.2" pathLength="100"/>
+      <rect class="badge-sq" x="-74" y="-74" width="148" height="148" rx="6"
+            fill="none" stroke="#E9CE93" stroke-width="2.2" transform="rotate(45)" pathLength="100"/>
+      <text x="0" y="19" text-anchor="middle" fill="#FFF2D4" font-family="Amiri,serif"
+            font-size="62" font-weight="700">ق</text>
+    </svg></div>
+      <div class="outro-title">QURAN DALAM ANGKA</div>
+      <div class="outro-ar" dir="rtl" lang="ar">القرآن بالأرقام</div>
+    </div>
+  </div>
+  <div id="vignette"></div>
+  <script src="timeline.js"></script>
+</body>
+</html>

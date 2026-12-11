@@ -1,0 +1,23 @@
+{
+  "template_id": "golden-orb-minimalist-v1",
+  "display_name": "Minimalist Midnight-Navy Golden Orb Vector Motion",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "palette": {
+    "bg_navy": "#07101E",
+    "orb_gold": "#FACC15",
+    "orb_core": "#FFF5CC",
+    "title_gold": "#F4D77B",
+    "stroke_white": "#E6E6DF",
+    "muted_text": "#94A3B8",
+    "hatch_slate": "#1E293B"
+  },
+  "audio": {
+    "sample_rate": 24000,
+    "crackle_gain": 0.045,
+    "sfx_gain": 0.55,
+    "vo_duck_db": -3.0
+  }
+}
